@@ -3,6 +3,7 @@ import struct, zlib, hashlib
 from pathlib import Path
 
 FONT_HASH = '9b1959db3b3abeb7efdaec26edf7dfe871a6039de8d614af7248575207be629e'
+WENKAI_HASH = 'f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a'
 PAIRS = [(32,255),(0x2000,0x206f),(0x2100,0x22ff),(0x2500,0x25ff),
          (0x3000,0x30ff),(0x4e00,0x9fff),(0xff01,0xffef)]
 
@@ -29,6 +30,8 @@ def encode(ttf):
 
 def load(path):
     data=Path(path).read_bytes()
-    if hashlib.sha256(data).hexdigest()!=FONT_HASH:
-        raise ValueError('需要此次验证的本地 simhei.ttf，文件哈希不匹配。')
-    return encode(data)
+    names = {FONT_HASH:b'SimHei', WENKAI_HASH:b'LXGWWenKai-Medium'}
+    name = names.get(hashlib.sha256(data).hexdigest())
+    if not name:
+        raise ValueError('字体不匹配。请指定发布包内原版霞鹜文楷 Medium 或已验证的本机黑体。')
+    return (*encode(data), name)

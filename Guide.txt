@@ -1,0 +1,36 @@
+钢铁雄心 IV  /  ImGui 调试界面汉化                         v1.0.0
+Windows 10/11 x64  ·  Steam v1.20.2.1.0f3f 和 v1.20.2.0.25c1 指定构建
+
+先完整解压 ZIP 到自己的文件夹。请保留同目录的字体和许可文件。
+工具离线运行，使用 .NET Framework 4.8，无需安装 Python 或系统黑体。
+只为自己的游戏生成独立副本。请勿分享生成的游戏程序。
+本工具和副本均未签名。请核对来源与校验值，不要关闭安全防护。
+
+1    保持 Steam 运行。退出游戏，等待 Steam 更新或移动完成。
+2    双击 HOI4-ImGui-ZH.exe。自动定位失败时，点「手动选择」选原版 hoi4.exe。
+     查找方法为 Steam 库 → 右键游戏 → 管理 → 浏览本地文件。
+3    推荐用随包的霞鹜文楷 Medium 和 18 px。点「生成汉化版」，等待校验完成。
+     在游戏目录新建 hoi4_ImGui_ZH.exe，保留原版。请至少留出 100 MB 空间。
+4    点「启动汉化版」。可选「桌面快捷方式」，创建后请保留工具目录。
+5    进入可使用控制台的单人游戏。打开控制台（常用 Esc 下方的键），逐行输入
+     imgui on
+     imgui show
+     imgui show profiler
+     在性能分析器中点「脚本 → 开始」，运行几秒后点「停止」。
+     用 imgui show ai_strategy 查看 AI 策略，或用 imgui show characters 查看角色。
+     imgui hide all 隐藏所有窗口，imgui off 关闭调试层。
+     commands.txt 列出 27 个显示命令，建议一次打开一个窗口。
+
+游戏主菜单语言不变，角色名等动态内容取决于游戏本身的语言。
+少数长文本需要拉宽窗口。简体中文 Windows 环境能更好地显示工具界面。
+只验证了指定版本。Steam 更新后如文件不匹配，请继续用原版并等待适配。
+升级游戏后或想更换字体、字号，请退出游戏，移除已验证副本后重新生成。
+迁移 Steam 库后重新打开工具，确认目录。移除旧桌面快捷方式，再创建新快捷方式。
+遇到同名未知文件请自行核对并备份，工具不会覆盖它。
+回退时从 Steam 启动原版即可。移除副本仅删除已校验的 hoi4_ImGui_ZH.exe。
+无须把工具复制到游戏目录、创意工坊或 mod 目录。
+
+项目与更新   https://github.com/jllkstea/hoi4-imgui-zh/releases
+字体来源     https://github.com/lxgw/LxgwWenKai/releases/tag/v1.530
+LXGWWenKai-Medium.ttf 保持上游原文件，随附 OFL.txt。微软黑体为可选本机字体。
+本项目为非官方玩家工具。

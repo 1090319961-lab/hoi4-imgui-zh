@@ -6,6 +6,7 @@ from font_codec import load, ranges
 HERE = Path(__file__).resolve().parent
 BASE, DT = 0x140000000, 0xc00
 BUILDS = {
+    "d4584fdaf6593ca08696715c8fb773a87bde28727c92b6b7f796c9b01aab16fe":"postern",
     "89a2490b21bba02f95c753b30399f563ade2cfa8af4ac7068cd77a4c0637a2fd":"sample",
     "7c0be4eabf7dff4b9f0196850587325668f383180ae27a6d50623ce307683ecf":"steam"
 }
@@ -55,7 +56,7 @@ def build(source,font,px=18):
         struct.pack_into('<i',data,off,dest-(off+DT+4))
         require(rel(off)==dest,'相对地址错误')
     dr=meta['dr']
-    b85,size=load(font)
+    b85,size,font_name=load(font)
     require(len(b85)*4==size*5 and b85[0]==55 and 0 not in b85,'字体编码失败')
     f=meta['font']
     def old(r):return r-dr
@@ -63,7 +64,7 @@ def build(source,font,px=18):
         p=old(r)
         require(data[p:p+len(s)+1]==s+b'\0',f'原文字节不符 0x{r:X}')
     strcheck(rel(f+3),b'ProggyClean.ttf, %dpx')
-    redirect(f+3,rel(f+3),add(b'SimHei.ttf, %dpx\0'))
+    redirect(f+3,rel(f+3),add(font_name+b'.ttf, %dpx\0'))
     # The range table and 13px constant reside 28 bytes apart in both builds.
     default_px=rel(f-0x27)
     require(data[old(default_px):old(default_px)+4]==struct.pack('<f',13),'字号不符')
