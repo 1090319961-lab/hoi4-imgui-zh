@@ -1,0 +1,6 @@
+imgui on
+imgui show profiler
+imgui show characters
+imgui show ai_strategy
+imgui show evolve_ship
+imgui show ai_theatre
