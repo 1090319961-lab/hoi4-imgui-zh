@@ -1,0 +1,6420 @@
+{
+ "build": "steam",
+ "sha256": "7c0be4eabf7dff4b9f0196850587325668f383180ae27a6d50623ce307683ecf",
+ "dr": 6144,
+ "font": 36063915,
+ "records": [
+  [
+   "lea",
+   28812885,
+   "[targeted decision] ",
+   "[定向决议]      ",
+   2
+  ],
+  [
+   "lea",
+   28812997,
+   "[targeted decision] ",
+   "[定向决议]      ",
+   2
+  ],
+  [
+   "lea",
+   28813627,
+   "[idea] ",
+   "[理念]",
+   3
+  ],
+  [
+   "lea",
+   28814120,
+   "[advisor ",
+   "[顾问  ",
+   4
+  ],
+  [
+   "lea",
+   28814792,
+   "[mio policy] ",
+   "[军工政策]",
+   6
+  ],
+  [
+   "lea",
+   28814982,
+   ") to ",
+   ") 至",
+   7
+  ],
+  [
+   "lea",
+   28815433,
+   "[Recruit scientist] ",
+   "[招募科学家]   ",
+   8
+  ],
+  [
+   "lea",
+   28815531,
+   " Specialization: ",
+   "专长：        ",
+   9
+  ],
+  [
+   "lea",
+   28815822,
+   "Become spymaster",
+   "情报主管    ",
+   11
+  ],
+  [
+   "lea",
+   28815837,
+   "unhandled",
+   "未处理",
+   12
+  ],
+  [
+   "lea",
+   28816844,
+   " Specialization: ",
+   "专长：        ",
+   9
+  ],
+  [
+   "lea",
+   28816874,
+   " Specialization: ",
+   "专长：        ",
+   9
+  ],
+  [
+   "lea",
+   28817417,
+   "Become spymaster",
+   "情报主管    ",
+   11
+  ],
+  [
+   "lea",
+   28817557,
+   "unhandled",
+   "未处理",
+   12
+  ],
+  [
+   "lea",
+   28818230,
+   "Weight=",
+   "权重=",
+   15
+  ],
+  [
+   "lea",
+   28818284,
+   "Weight=",
+   "权重=",
+   15
+  ],
+  [
+   "lea",
+   28818308,
+   "Weight=",
+   "权重=",
+   15
+  ],
+  [
+   "lea",
+   28818349,
+   "Weight=",
+   "权重=",
+   15
+  ],
+  [
+   "lea",
+   28818973,
+   "Score: ",
+   "评分:",
+   17
+  ],
+  [
+   "lea",
+   28819028,
+   "Score: ",
+   "评分:",
+   17
+  ],
+  [
+   "lea",
+   28819052,
+   "Score: ",
+   "评分:",
+   17
+  ],
+  [
+   "lea",
+   28819098,
+   "Score: ",
+   "评分:",
+   17
+  ],
+  [
+   "lea",
+   28819268,
+   ", PP cost: ",
+   ", PP消耗:",
+   18
+  ],
+  [
+   "lea",
+   28819300,
+   ", PP cost: ",
+   ", PP消耗:",
+   18
+  ],
+  [
+   "lea",
+   28819918,
+   "No AI or PoliticalMinister",
+   "未找到 AI 或政治部长",
+   20
+  ],
+  [
+   "lea",
+   28820048,
+   "AI PP spending",
+   "AI 政治点数支出",
+   21
+  ],
+  [
+   "lea",
+   28820111,
+   "Invalid tag",
+   "国家代码无效",
+   22
+  ],
+  [
+   "lea",
+   28820135,
+   "Enable AI view to show details",
+   "启用 AI 视图以查看详情",
+   23
+  ],
+  [
+   "lea",
+   28820196,
+   "Showing political power spending of %s",
+   "正在显示 %s 的政治点数支出",
+   24
+  ],
+  [
+   "lea",
+   28823486,
+   "Ai Templates",
+   "AI 师编制",
+   25
+  ],
+  [
+   "lea",
+   28823581,
+   "Tag: %s",
+   "国家代码：%s",
+   26
+  ],
+  [
+   "lea",
+   28823635,
+   "AI View needs to be enabled to continue",
+   "请先启用 AI 视图",
+   27
+  ],
+  [
+   "lea",
+   28823755,
+   "No AI",
+   "无 AI",
+   28
+  ],
+  [
+   "lea",
+   28823785,
+   "AI template roles",
+   "AI 师编制用途",
+   29
+  ],
+  [
+   "lea",
+   28824822,
+   "%s (prio: %s, weight: %s, pick: %s%%)",
+   "%s（优先级：%s，权重：%s，选中概率：%s%%）",
+   30
+  ],
+  [
+   "lea",
+   28825084,
+   "Target templates:",
+   "目标编制：",
+   31
+  ],
+  [
+   "lea",
+   28825326,
+   "%s %s (upgrade prio: %s)",
+   "%s %s（升级优先级：%s）",
+   34
+  ],
+  [
+   "lea",
+   28825659,
+   "match: %s",
+   "匹配度：%s",
+   35
+  ],
+  [
+   "lea",
+   28826016,
+   "match: %s",
+   "匹配度：%s",
+   35
+  ],
+  [
+   "lea",
+   28826110,
+   "There is no existing template with correct role",
+   "现有编制中没有符合此用途的编制",
+   36
+  ],
+  [
+   "lea",
+   28826230,
+   "replace with '%s' at match %s (target_min_match: %s)",
+   "替换为“%s”，匹配度 %s（最低要求 %s）",
+   37
+  ],
+  [
+   "lea",
+   28826844,
+   "AI Division Production",
+   "AI 师生产",
+   38
+  ],
+  [
+   "lea",
+   28826884,
+   "Invalid tag",
+   "国家代码无效",
+   22
+  ],
+  [
+   "lea",
+   28826923,
+   "Enable AI view to show details",
+   "启用 AI 视图以查看详情",
+   23
+  ],
+  [
+   "lea",
+   28827056,
+   "No AI",
+   "无 AI",
+   28
+  ],
+  [
+   "lea",
+   28827437,
+   "Desire <3",
+   "组建需求",
+   42
+  ],
+  [
+   "lea",
+   28827474,
+   "Nr Active Divisions: %i",
+   "现役师数：%i",
+   43
+  ],
+  [
+   "lea",
+   28827488,
+   "Nr Wanted Divisions: %i",
+   "期望师数：%i",
+   44
+  ],
+  [
+   "lea",
+   28827500,
+   "breakdown [nr wanted]",
+   "期望师数明细",
+   45
+  ],
+  [
+   "lea",
+   28827647,
+   "From fronts:    %i * %.2f = %.2f",
+   "来自战线：%i × %.2f = %.2f",
+   46
+  ],
+  [
+   "lea",
+   28827757,
+   "From factories: %i * %.2f = %.2f",
+   "来自工厂：%i × %.2f = %.2f",
+   47
+  ],
+  [
+   "lea",
+   28827863,
+   "From manpower:  %i * %.2f = %.2f",
+   "来自人力：%i × %.2f = %.2f",
+   48
+  ],
+  [
+   "lea",
+   28827896,
+   "Threat factor:  %.2f",
+   "威胁系数：%.2f",
+   49
+  ],
+  [
+   "lea",
+   28827908,
+   "(note that other factors can also affect, like type of government, being at war, having a dangerous neighbor, etc)",
+   "政体、战争状态、邻国威胁等因素也会影响结果。",
+   50
+  ],
+  [
+   "lea",
+   28828683,
+   "Error: the array of division template is not aligned with the needs. Make sure the AI has ticked a few hours.",
+   "师编制数组与需求不匹配。请让游戏推进几小时，等待 AI 更新。",
+   51
+  ],
+  [
+   "lea",
+   28828695,
+   "Role",
+   "用途",
+   52
+  ],
+  [
+   "lea",
+   28828712,
+   "Current",
+   "当前",
+   53
+  ],
+  [
+   "lea",
+   28828729,
+   "Wanted",
+   "需求",
+   54
+  ],
+  [
+   "lea",
+   28828746,
+   "Being Built",
+   "组建中",
+   55
+  ],
+  [
+   "lea",
+   28828763,
+   "Total Being Built",
+   "组建总数",
+   56
+  ],
+  [
+   "lea",
+   28835822,
+   "Ai Equipment",
+   "AI 装备",
+   59
+  ],
+  [
+   "lea",
+   28835950,
+   "AI View needs to be enabled to continue",
+   "请先启用 AI 视图",
+   27
+  ],
+  [
+   "lea",
+   28836124,
+   "No AI",
+   "无 AI",
+   28
+  ],
+  [
+   "lea",
+   28836154,
+   "Best equipment variant by role",
+   "各用途的最佳装备型号",
+   60
+  ],
+  [
+   "lea",
+   28836191,
+   "Role",
+   "用途",
+   52
+  ],
+  [
+   "lea",
+   28836208,
+   "Variant",
+   "型号",
+   61
+  ],
+  [
+   "lea",
+   28836225,
+   "Matching (0..1)",
+   "匹配度（0～1）",
+   62
+  ],
+  [
+   "lea",
+   28836242,
+   "Score",
+   "评分",
+   63
+  ],
+  [
+   "lea",
+   28836542,
+   "Equipment upgrade targets",
+   "装备升级目标",
+   65
+  ],
+  [
+   "lea",
+   28836577,
+   "From",
+   "原型号",
+   66
+  ],
+  [
+   "lea",
+   28836594,
+   "To",
+   "新型号",
+   67
+  ],
+  [
+   "lea",
+   28836611,
+   "Transition",
+   "过渡",
+   68
+  ],
+  [
+   "lea",
+   28836657,
+   "yes",
+   "是",
+   69
+  ],
+  [
+   "lea",
+   28836705,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   28836761,
+   "Available roles",
+   "可用用途",
+   71
+  ],
+  [
+   "lea",
+   28838362,
+   "Role priority: %s",
+   "用途优先级：%s",
+   73
+  ],
+  [
+   "lea",
+   28839013,
+   "Available equipment variants",
+   "可用装备型号",
+   75
+  ],
+  [
+   "lea",
+   28840893,
+   "Showing fronts of %s",
+   "正在显示 %s 的战线",
+   76
+  ],
+  [
+   "lea",
+   28841448,
+   "GoTo",
+   "定位",
+   77
+  ],
+  [
+   "lea",
+   28841715,
+   "AIFC score=",
+   "AI评分=  ",
+   80
+  ],
+  [
+   "lea",
+   28841769,
+   "AIFC score=",
+   "AI评分=  ",
+   80
+  ],
+  [
+   "lea",
+   28842005,
+   ", Front ",
+   ",战线 ",
+   81
+  ],
+  [
+   "lea",
+   28843230,
+   "No AI or MilitaryMinister",
+   "未找到 AI 或军事部长",
+   83
+  ],
+  [
+   "lea",
+   28843429,
+   "Showing units of %s",
+   "正在显示 %s 的部队",
+   84
+  ],
+  [
+   "lea",
+   28843853,
+   "GoTo",
+   "定位",
+   77
+  ],
+  [
+   "lea",
+   28844315,
+   "Score=",
+   "评分",
+   86
+  ],
+  [
+   "lea",
+   28844369,
+   "Score=",
+   "评分",
+   86
+  ],
+  [
+   "lea",
+   28844393,
+   "Score=",
+   "评分",
+   86
+  ],
+  [
+   "lea",
+   28844438,
+   "Score=",
+   "评分",
+   86
+  ],
+  [
+   "lea",
+   28845852,
+   "AI Force Concentration",
+   "AI 兵力集中",
+   87
+  ],
+  [
+   "lea",
+   28845887,
+   "Invalid tag",
+   "国家代码无效",
+   22
+  ],
+  [
+   "lea",
+   28845924,
+   "Front info",
+   "战线信息",
+   88
+  ],
+  [
+   "lea",
+   28845950,
+   "Unit info",
+   "部队信息",
+   89
+  ],
+  [
+   "lea",
+   28846053,
+   "Calculate Targets",
+   "计算目标",
+   90
+  ],
+  [
+   "lea",
+   28846484,
+   "%i enemies: %s",
+   "%i 个敌方目标：%s",
+   91
+  ],
+  [
+   "lea",
+   28846516,
+   "Reselect Target",
+   "重新选择目标",
+   92
+  ],
+  [
+   "lea",
+   28846755,
+   "Freshness: %s",
+   "时效性：%s",
+   93
+  ],
+  [
+   "lea",
+   28847730,
+   "%i strategic Targets (%i flood-fill iterations):",
+   "%i 个战略目标（区域填充迭代 %i 次）：",
+   94
+  ],
+  [
+   "lea",
+   28848053,
+   "Unknown",
+   "未知 ",
+   96
+  ],
+  [
+   "lea",
+   28848081,
+   "Naval base",
+   "海军港 ",
+   97
+  ],
+  [
+   "lea",
+   28848120,
+   "Supply hub",
+   "补给站 ",
+   98
+  ],
+  [
+   "lea",
+   28848186,
+   "Capital",
+   "首都 ",
+   100
+  ],
+  [
+   "lea",
+   28848372,
+   "Score: %s - %s target in %s (cost: %s)",
+   "评分：%s，%s 目标位于 %s（代价：%s）",
+   101
+  ],
+  [
+   "lea",
+   28849402,
+   "Score breakdown",
+   "评分明细",
+   102
+  ],
+  [
+   "lea",
+   28849446,
+   "Total: %s",
+   "总计：%s",
+   103
+  ],
+  [
+   "lea",
+   28849845,
+   "Should receive %i units",
+   "应分配 %i 支部队",
+   105
+  ],
+  [
+   "lea",
+   28849878,
+   "%i assigned units",
+   "已分配 %i 支部队",
+   106
+  ],
+  [
+   "lea",
+   28850084,
+   "GoTo",
+   "定位",
+   77
+  ],
+  [
+   "lea",
+   28850241,
+   "Army: ",
+   "集团军：",
+   108
+  ],
+  [
+   "lea",
+   28850327,
+   ", led by",
+   "，指挥",
+   109
+  ],
+  [
+   "lea",
+   28850478,
+   "Showing fronts of %s",
+   "正在显示 %s 的战线",
+   76
+  ],
+  [
+   "lea",
+   28850529,
+   "Normal",
+   "常规",
+   110
+  ],
+  [
+   "lea",
+   28850574,
+   "Invasions",
+   "登陆",
+   111
+  ],
+  [
+   "lea",
+   28850608,
+   "Defense",
+   "防御",
+   112
+  ],
+  [
+   "lea",
+   28850635,
+   "Buffer",
+   "缓冲",
+   113
+  ],
+  [
+   "lea",
+   28850668,
+   "No AI ",
+   "无 AI",
+   114
+  ],
+  [
+   "lea",
+   28850747,
+   "No AI or MilitaryMinister",
+   "无 AI 或军事部长",
+   83
+  ],
+  [
+   "lea",
+   28851016,
+   "GoTo",
+   "定位",
+   77
+  ],
+  [
+   "lea",
+   28851129,
+   "Front ",
+   "战线",
+   115
+  ],
+  [
+   "lea",
+   28851183,
+   "Front ",
+   "战线",
+   115
+  ],
+  [
+   "lea",
+   28851207,
+   "Front ",
+   "战线",
+   115
+  ],
+  [
+   "lea",
+   28851245,
+   "Front ",
+   "战线",
+   115
+  ],
+  [
+   "lea",
+   28851538,
+   "Id: ",
+   "ID: ",
+   116
+  ],
+  [
+   "lea",
+   28851628,
+   " Demand:",
+   "需求  ",
+   117
+  ],
+  [
+   "lea",
+   28851773,
+   " Assigned:",
+   "已分配 ",
+   118
+  ],
+  [
+   "lea",
+   28851970,
+   " ExternalDemand: ",
+   "外部需求：  ",
+   119
+  ],
+  [
+   "lea",
+   28852000,
+   " ExternalDemand: ",
+   "外部需求：  ",
+   119
+  ],
+  [
+   "lea",
+   28853330,
+   "GoTo",
+   "定位",
+   77
+  ],
+  [
+   "lea",
+   28853443,
+   "Volunteer front ",
+   "志愿军战线 ",
+   120
+  ],
+  [
+   "lea",
+   28853492,
+   "Volunteer front ",
+   "志愿军战线 ",
+   120
+  ],
+  [
+   "lea",
+   28853516,
+   "Volunteer front ",
+   "志愿军战线 ",
+   120
+  ],
+  [
+   "lea",
+   28853560,
+   "Volunteer front ",
+   "志愿军战线 ",
+   120
+  ],
+  [
+   "lea",
+   28854080,
+   "AI Fronts",
+   "AI 战线",
+   121
+  ],
+  [
+   "lea",
+   28854139,
+   "Invalid tag",
+   "国家代码无效",
+   22
+  ],
+  [
+   "lea",
+   28854163,
+   "Enable AI view to show details",
+   "启用 AI 视图以查看详情",
+   23
+  ],
+  [
+   "lea",
+   28854315,
+   "Unit desire: %i/%i/%i, Front importance: %i",
+   "部队需求：%i/%i/%i，战线重要性：%i",
+   122
+  ],
+  [
+   "lea",
+   28854331,
+   "Armies: %i",
+   "集团军：%i",
+   123
+  ],
+  [
+   "lea",
+   28854432,
+   "Divisions: %i",
+   "师：%i",
+   124
+  ],
+  [
+   "lea",
+   28856685,
+   "%-12s: %2i (member of %s)",
+   "%-12s：%2i（隶属 %s）",
+   125
+  ],
+  [
+   "lea",
+   28857373,
+   "GoTo",
+   "定位",
+   77
+  ],
+  [
+   "lea",
+   28857504,
+   "Planning: %3i%%",
+   "计划加成：%3i%%",
+   128
+  ],
+  [
+   "lea",
+   28857754,
+   "Entrenched: %3i%%",
+   "堑壕加成：%3i%%",
+   130
+  ],
+  [
+   "lea",
+   28858211,
+   "Cached Max Supply: ",
+   "缓存补给上限:",
+   131
+  ],
+  [
+   "lea",
+   28858324,
+   "Cached Max Supply: ",
+   "缓存补给上限:",
+   131
+  ],
+  [
+   "lea",
+   28858473,
+   " Actual Supply Use: ",
+   " 实际补给用量:",
+   132
+  ],
+  [
+   "lea",
+   28858503,
+   " Actual Supply Use: ",
+   " 实际补给用量:",
+   132
+  ],
+  [
+   "lea",
+   28858886,
+   "Recalc Supply",
+   "重算补给",
+   133
+  ],
+  [
+   "lea",
+   28861958,
+   "<unknown>",
+   "<未知>",
+   135
+  ],
+  [
+   "lea",
+   28862038,
+   "<unknown>",
+   "<未知>",
+   135
+  ],
+  [
+   "lea",
+   28862765,
+   "null (%i)",
+   "空值（%i）",
+   136
+  ],
+  [
+   "lea",
+   28862847,
+   "invalid (%i)",
+   "无效（%i）",
+   137
+  ],
+  [
+   "lea",
+   28864274,
+   "No area covering province ",
+   "未覆盖该省：",
+   138
+  ],
+  [
+   "lea",
+   28864380,
+   "Area %i: %.3f",
+   "区域 %i：%.3f",
+   139
+  ],
+  [
+   "lea",
+   28864735,
+   "Areas (%s): %.3f",
+   "区域（%s）：%.3f",
+   141
+  ],
+  [
+   "lea",
+   28868752,
+   "Ai Strategy",
+   "AI 策略",
+   146
+  ],
+  [
+   "lea",
+   28868991,
+   "Map modes",
+   "地图模式",
+   147
+  ],
+  [
+   "lea",
+   28869020,
+   "Active strategies",
+   "生效中的策略",
+   148
+  ],
+  [
+   "lea",
+   28869059,
+   "Strategy values",
+   "策略数值",
+   149
+  ],
+  [
+   "lea",
+   28869088,
+   "Equipment production",
+   "装备生产",
+   150
+  ],
+  [
+   "lea",
+   28869118,
+   "Research",
+   "科研",
+   151
+  ],
+  [
+   "lea",
+   28869151,
+   "Operatives Missions",
+   "特工任务",
+   152
+  ],
+  [
+   "lea",
+   28869180,
+   "Training",
+   "训练",
+   153
+  ],
+  [
+   "lea",
+   28869295,
+   "Filter##ActiveStrategies",
+   "筛选##ActiveStrategies",
+   734
+  ],
+  [
+   "lea",
+   28870030,
+   " (reverse ",
+   "（反向 ",
+   154
+  ],
+  [
+   "lea",
+   28870062,
+   " (reverse ",
+   "（反向 ",
+   154
+  ],
+  [
+   "lea",
+   28870729,
+   "No map mode manager",
+   "无地图模式管理器",
+   155
+  ],
+  [
+   "lea",
+   28870755,
+   "AI View is needed to disable rendering during AI update",
+   "需要启用 AI 视图，才能在 AI 更新期间暂停渲染",
+   156
+  ],
+  [
+   "lea",
+   28870843,
+   "Unit Controller State Min. Divs.",
+   "部队控制器：地区最少师数",
+   157
+  ],
+  [
+   "lea",
+   28870892,
+   "Unit Controller State Weight",
+   "部队控制器：地区权重",
+   158
+  ],
+  [
+   "lea",
+   28870941,
+   "Unit Controller ProvinceWeight",
+   "部队控制器：省份权重",
+   159
+  ],
+  [
+   "lea",
+   28871021,
+   "AI Areas Priority",
+   "AI 区域优先级",
+   160
+  ],
+  [
+   "lea",
+   28871110,
+   "AI Front Importance",
+   "AI 战线重要性",
+   161
+  ],
+  [
+   "lea",
+   28871235,
+   "None",
+   "无",
+   162
+  ],
+  [
+   "lea",
+   28871299,
+   "This map mode requires AI view to be enabled",
+   "此地图模式需要启用 AI 视图",
+   163
+  ],
+  [
+   "lea",
+   28871365,
+   "Select a division to see the weight associated with its garisoning order. Note that you might need to tick a few hours.",
+   "选中一个师可查看其驻防命令的权重。游戏可能需要推进几小时。",
+   164
+  ],
+  [
+   "lea",
+   28871427,
+   "Requires AI view",
+   "需要 AI 视图",
+   165
+  ],
+  [
+   "lea",
+   28871451,
+   "Show equipment with zero factories",
+   "显示未分配工厂的装备",
+   166
+  ],
+  [
+   "lea",
+   28871470,
+   "Show strategies with a value of zero",
+   "显示数值为零的策略",
+   167
+  ],
+  [
+   "lea",
+   28871496,
+   "Clear cache",
+   "清除缓存",
+   168
+  ],
+  [
+   "lea",
+   28872012,
+   "Archetype",
+   "装备类型",
+   169
+  ],
+  [
+   "lea",
+   28872052,
+   "Need Equipment",
+   "装备需求",
+   170
+  ],
+  [
+   "lea",
+   28872092,
+   "Needed Factories",
+   "所需工厂",
+   171
+  ],
+  [
+   "lea",
+   28872132,
+   "Assigned Factories",
+   "已分配工厂",
+   172
+  ],
+  [
+   "lea",
+   28872592,
+   "Strategy",
+   "策略",
+   173
+  ],
+  [
+   "lea",
+   28872630,
+   "Id",
+   "编号",
+   174
+  ],
+  [
+   "lea",
+   28872668,
+   "Value",
+   "数值",
+   175
+  ],
+  [
+   "lea",
+   28873437,
+   "Strategy",
+   "策略",
+   173
+  ],
+  [
+   "lea",
+   28873473,
+   "Id",
+   "编号",
+   174
+  ],
+  [
+   "lea",
+   28873509,
+   "Value",
+   "数值",
+   175
+  ],
+  [
+   "lea",
+   28874102,
+   "AI Role",
+   "AI 用途",
+   176
+  ],
+  [
+   "lea",
+   28874142,
+   "Need Equipment",
+   "装备需求",
+   170
+  ],
+  [
+   "lea",
+   28874182,
+   "Needed Factories",
+   "所需工厂",
+   171
+  ],
+  [
+   "lea",
+   28874222,
+   "Assigned Factories",
+   "已分配工厂",
+   172
+  ],
+  [
+   "lea",
+   28874754,
+   "Best variant for role: %s %s (%s)",
+   "此用途的最佳型号：%s %s（%s）",
+   177
+  ],
+  [
+   "lea",
+   28874959,
+   "Strategy",
+   "策略",
+   173
+  ],
+  [
+   "lea",
+   28874997,
+   "Id",
+   "编号",
+   174
+  ],
+  [
+   "lea",
+   28875035,
+   "Value",
+   "数值",
+   175
+  ],
+  [
+   "lea",
+   28875930,
+   " needed for divisions being recruited\nMinus ",
+   "新编师所需\n减去                      ",
+   178
+  ],
+  [
+   "lea",
+   28875960,
+   " needed for divisions being recruited\nMinus ",
+   "新编师所需\n减去                      ",
+   178
+  ],
+  [
+   "lea",
+   28876149,
+   " already in stockpile\n",
+   "已有库存\n         ",
+   179
+  ],
+  [
+   "lea",
+   28876179,
+   " already in stockpile\n",
+   "已有库存\n         ",
+   179
+  ],
+  [
+   "lea",
+   28876560,
+   "from recruitment",
+   "来自征募",
+   180
+  ],
+  [
+   "lea",
+   28877424,
+   " of ",
+   "的 ",
+   181
+  ],
+  [
+   "lea",
+   28879379,
+   "surplus to produce for fielded divisions",
+   "现役师额外生产量",
+   184
+  ],
+  [
+   "lea",
+   28879677,
+   " of ",
+   "的 ",
+   181
+  ],
+  [
+   "lea",
+   28880761,
+   "surplus to produce for garrison",
+   "驻防额外生产量",
+   186
+  ],
+  [
+   "lea",
+   28880973,
+   "Related strategies",
+   "相关策略",
+   187
+  ],
+  [
+   "lea",
+   28881671,
+   "Mission desire",
+   "任务意愿",
+   191
+  ],
+  [
+   "lea",
+   28882969,
+   "Min",
+   "最小",
+   193
+  ],
+  [
+   "lea",
+   28883100,
+   "Max",
+   "最大",
+   194
+  ],
+  [
+   "lea",
+   28883231,
+   "Default",
+   "默认",
+   195
+  ],
+  [
+   "lea",
+   28884048,
+   "Show empty",
+   "显示空项",
+   198
+  ],
+  [
+   "lea",
+   28884085,
+   "Search",
+   "搜索",
+   199
+  ],
+  [
+   "lea",
+   28884343,
+   "Token",
+   "标识",
+   201
+  ],
+  [
+   "lea",
+   28884377,
+   "Target",
+   "目标",
+   202
+  ],
+  [
+   "lea",
+   28884413,
+   "Weighted Value",
+   "加权值",
+   203
+  ],
+  [
+   "lea",
+   28885121,
+   "Live state",
+   "实时状态",
+   204
+  ],
+  [
+   "lea",
+   28885156,
+   "Surrender level",
+   "投降进度",
+   205
+  ],
+  [
+   "lea",
+   28885197,
+   "  (halts training)",
+   "（暂停训练）",
+   206
+  ],
+  [
+   "lea",
+   28885302,
+   "Divisions",
+   "师",
+   207
+  ],
+  [
+   "lea",
+   28885339,
+   "In active combat",
+   "交战中",
+   209
+  ],
+  [
+   "lea",
+   28885395,
+   "  (halts training)",
+   "（暂停训练）",
+   206
+  ],
+  [
+   "lea",
+   28885488,
+   "Imminent-war signals",
+   "战争临近信号",
+   211
+  ],
+  [
+   "lea",
+   28885533,
+   "Training halted?",
+   "训练是否暂停",
+   213
+  ],
+  [
+   "lea",
+   28885550,
+   "yes",
+   "是",
+   69
+  ],
+  [
+   "lea",
+   28885557,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   28885612,
+   "Imminent-war signal details",
+   "战争临近信号明细",
+   214
+  ],
+  [
+   "lea",
+   28885679,
+   "Country",
+   "国家",
+   215
+  ],
+  [
+   "lea",
+   28885713,
+   "Reason",
+   "原因",
+   216
+  ],
+  [
+   "lea",
+   28885747,
+   "Detail",
+   "详情",
+   217
+  ],
+  [
+   "lea",
+   28886099,
+   "Deploy thresholds (DEPLOY_MIN_*)",
+   "部署门槛（DEPLOY_MIN_*）",
+   223
+  ],
+  [
+   "lea",
+   28886228,
+   "Tier",
+   "档位",
+   224
+  ],
+  [
+   "lea",
+   28886262,
+   "Min training",
+   "最低训练度",
+   225
+  ],
+  [
+   "lea",
+   28886296,
+   "Min equipment",
+   "最低装备率",
+   226
+  ],
+  [
+   "lea",
+   28886346,
+   "Peace (default)",
+   "和平（默认）",
+   227
+  ],
+  [
+   "lea",
+   28886432,
+   "War (engaged > ",
+   "战时(交战> ",
+   228
+  ],
+  [
+   "lea",
+   28886545,
+   "War (engaged > ",
+   "战时(交战> ",
+   228
+  ],
+  [
+   "lea",
+   28886888,
+   "Surrender (surrender > 0)",
+   "投降进度大于零",
+   229
+  ],
+  [
+   "lea",
+   28886919,
+   "Surrender tier subtracts (surrender * 0.5) on top, plus a per-call random offset of +/-0.10.",
+   "投降档位额外减去投降进度的 0.5 倍，每次调用再随机调整 ±0.10。",
+   230
+  ],
+  [
+   "lea",
+   28887001,
+   "Per-army training gates",
+   "各集团军训练条件",
+   231
+  ],
+  [
+   "lea",
+   28887068,
+   "Define",
+   "定义",
+   232
+  ],
+  [
+   "lea",
+   28887102,
+   "Trigger",
+   "触发条件",
+   233
+  ],
+  [
+   "lea",
+   28887177,
+   "halt when engaged ratio > %s",
+   "交战比例 > %s 时暂停",
+   235
+  ],
+  [
+   "lea",
+   28887303,
+   "abort when supply < %s",
+   "补给 < %s 时中止",
+   237
+  ],
+  [
+   "lea",
+   28887429,
+   "abort when equipment < %s",
+   "装备 < %s 时中止",
+   239
+  ],
+  [
+   "lea",
+   28887555,
+   "won't start until supply >= %s",
+   "补给达到 %s 才开始",
+   241
+  ],
+  [
+   "lea",
+   28887681,
+   "won't start until equipment >= %s",
+   "装备达到 %s 才开始",
+   243
+  ],
+  [
+   "lea",
+   28887807,
+   "stop when >= %s of group at TRAINING_MAX_LEVEL",
+   "编组中达到 TRAINING_MAX_LEVEL 的比例 ≥ %s 时停止",
+   245
+  ],
+  [
+   "lea",
+   28889264,
+   "Theatre Id: ",
+   "战区号",
+   246
+  ],
+  [
+   "lea",
+   28891946,
+   "GoTo",
+   "定位",
+   77
+  ],
+  [
+   "lea",
+   28892059,
+   "Front ",
+   "战线",
+   115
+  ],
+  [
+   "lea",
+   28892172,
+   "Front ",
+   "战线",
+   115
+  ],
+  [
+   "lea",
+   28892509,
+   "Id: ",
+   "ID: ",
+   116
+  ],
+  [
+   "lea",
+   28892629,
+   "Id: ",
+   "ID: ",
+   116
+  ],
+  [
+   "lea",
+   28892807,
+   " Demand:",
+   "需求  ",
+   117
+  ],
+  [
+   "lea",
+   28892998,
+   " Assigned:",
+   "已分配 ",
+   118
+  ],
+  [
+   "lea",
+   28893028,
+   " Assigned:",
+   "已分配 ",
+   118
+  ],
+  [
+   "lea",
+   28893221,
+   " ExternalDemand: ",
+   "外部需求：  ",
+   119
+  ],
+  [
+   "lea",
+   28893251,
+   " ExternalDemand: ",
+   "外部需求：  ",
+   119
+  ],
+  [
+   "lea",
+   28894172,
+   "Connected With Theatre: ",
+   "相连战区：         ",
+   249
+  ],
+  [
+   "lea",
+   28894277,
+   "Connected With Theatre: ",
+   "相连战区：         ",
+   249
+  ],
+  [
+   "lea",
+   28896223,
+   " FrontId: ",
+   "战线号 ",
+   250
+  ],
+  [
+   "lea",
+   28896253,
+   " FrontId: ",
+   "战线号 ",
+   250
+  ],
+  [
+   "lea",
+   28896476,
+   " Score: ",
+   "评分  ",
+   251
+  ],
+  [
+   "lea",
+   28898374,
+   "No AI ",
+   "无 AI",
+   114
+  ],
+  [
+   "lea",
+   28898502,
+   "AI Theatre",
+   "AI 战区",
+   252
+  ],
+  [
+   "lea",
+   28898817,
+   "Enable AI View",
+   "启用 AI 视图",
+   253
+  ],
+  [
+   "lea",
+   28898870,
+   "Enable TheatreSystem",
+   "启用战区系统",
+   254
+  ],
+  [
+   "lea",
+   28898918,
+   "No AI ",
+   "无 AI",
+   114
+  ],
+  [
+   "lea",
+   28899008,
+   "Enable Map View",
+   "启用地图视图",
+   255
+  ],
+  [
+   "lea",
+   28899091,
+   "No AI ",
+   "无 AI",
+   114
+  ],
+  [
+   "lea",
+   28899212,
+   "Regenerate Ai Theatres",
+   "重新生成 AI 战区",
+   256
+  ],
+  [
+   "lea",
+   28899249,
+   "No AI ",
+   "无 AI",
+   114
+  ],
+  [
+   "lea",
+   28899368,
+   "Tag",
+   "国家代码",
+   257
+  ],
+  [
+   "lea",
+   28899415,
+   "Unassign All Unts",
+   "取消全部部队分配",
+   258
+  ],
+  [
+   "lea",
+   28899551,
+   "Invalid tag",
+   "国家代码无效",
+   22
+  ],
+  [
+   "lea",
+   28899613,
+   "Showing theatres of %s",
+   "正在显示 %s 的战区",
+   259
+  ],
+  [
+   "lea",
+   28899627,
+   "FlowUnits Prepass Stats",
+   "部队调配预处理统计",
+   260
+  ],
+  [
+   "lea",
+   28899662,
+   "Unit Pool: %d total, %d active (scored), %d skipped",
+   "部队池：共 %d 支，已评分 %d 支，跳过 %d 支",
+   261
+  ],
+  [
+   "lea",
+   28899687,
+   "  Skipped - In Combat: %d",
+   "  跳过（交战中）：%d",
+   262
+  ],
+  [
+   "lea",
+   28899702,
+   "  Skipped - Naval Transfer: %d",
+   "  跳过（海运中）：%d",
+   263
+  ],
+  [
+   "lea",
+   28899717,
+   "  Skipped - Understaffed Front: %d",
+   "  跳过（战线兵力不足）：%d",
+   264
+  ],
+  [
+   "lea",
+   28899732,
+   "Fronts: %d",
+   "战线数：%d",
+   265
+  ],
+  [
+   "lea",
+   28899748,
+   "Score Evaluations: %d (saved %d)",
+   "评分次数：%d（节省 %d 次）",
+   266
+  ],
+  [
+   "lea",
+   28899784,
+   "No AI ",
+   "无 AI",
+   114
+  ],
+  [
+   "lea",
+   28900079,
+   "Edit ",
+   "编辑",
+   267
+  ],
+  [
+   "lea",
+   28900109,
+   "Delete",
+   "删除",
+   268
+  ],
+  [
+   "lea",
+   28900160,
+   "StateList ",
+   "地区列表",
+   269
+  ],
+  [
+   "lea",
+   28900231,
+   "UnitList ",
+   "部队列表",
+   270
+  ],
+  [
+   "lea",
+   28900312,
+   "UnitList AreaDefense",
+   "区域防御部队",
+   271
+  ],
+  [
+   "lea",
+   28900392,
+   "FrontList ",
+   "战线列表",
+   272
+  ],
+  [
+   "lea",
+   28900456,
+   "Connections ",
+   "连接关系",
+   273
+  ],
+  [
+   "lea",
+   28901309,
+   "LOCATION ERROR",
+   "位置错误",
+   274
+  ],
+  [
+   "lea",
+   28901343,
+   "Failed to select a province during this country's air vs air attack step.\nThis prevents certain modifiers from being applied.",
+   "本国空战结算时未能选定省份。\n部分修正因此未能生效。",
+   275
+  ],
+  [
+   "lea",
+   28901365,
+   "Province %d",
+   "省份 %d",
+   276
+  ],
+  [
+   "lea",
+   28901477,
+   "Province used during this country's air vs air attack step to determine certain modifiers.",
+   "本国空战结算时用于确定部分修正的省份。",
+   277
+  ],
+  [
+   "lea",
+   28901498,
+   "No air vs air combat",
+   "无空战",
+   278
+  ],
+  [
+   "lea",
+   28901666,
+   "Superiority: %s%%",
+   "制空权：%s%%",
+   280
+  ],
+  [
+   "lea",
+   28901728,
+   "Friendly superiority: %s",
+   "友方制空值：%s",
+   281
+  ],
+  [
+   "lea",
+   28901774,
+   "Enemy superiority: %s",
+   "敌方制空值：%s",
+   282
+  ],
+  [
+   "lea",
+   28901844,
+   "Detection vs",
+   "对以下目标的探测",
+   283
+  ],
+  [
+   "lea",
+   28901906,
+   "Radar efficiency: %s",
+   "雷达效率：%s",
+   284
+  ],
+  [
+   "lea",
+   28901952,
+   "Base detection: %s",
+   "基础探测：%s",
+   285
+  ],
+  [
+   "lea",
+   28902264,
+   "Currently %d air-wings are assigned to this region of which %d have mission(s) selected and %d are active. Air-wings in transfer are not shown.",
+   "本空域共分配 %d 支联队，其中 %d 支已选任务，%d 支正在执行。转场中的联队不显示。",
+   287
+  ],
+  [
+   "lea",
+   28902406,
+   "Air-wing",
+   "联队",
+   289
+  ],
+  [
+   "lea",
+   28902443,
+   "Executing\nmission",
+   "执行中\n任务",
+   290
+  ],
+  [
+   "lea",
+   28902480,
+   "Carrier/\nScrambled",
+   "舰载机/\n紧急起飞",
+   291
+  ],
+  [
+   "lea",
+   28902517,
+   "Effect-\niveness",
+   "任务\n效率",
+   292
+  ],
+  [
+   "lea",
+   28902557,
+   "Planes",
+   "飞机",
+   293
+  ],
+  [
+   "lea",
+   28902589,
+   "Effect.\nplanes",
+   "有效\n飞机数",
+   294
+  ],
+  [
+   "lea",
+   28902626,
+   "Superiority\ncontrib.",
+   "制空\n贡献",
+   295
+  ],
+  [
+   "lea",
+   28902663,
+   "Disruption",
+   "干扰",
+   296
+  ],
+  [
+   "lea",
+   28902703,
+   "Attack",
+   "攻击",
+   297
+  ],
+  [
+   "lea",
+   28902735,
+   "Defense",
+   "防御",
+   112
+  ],
+  [
+   "lea",
+   28902767,
+   "Agility",
+   "机动",
+   298
+  ],
+  [
+   "lea",
+   28902804,
+   "History\nDmg done",
+   "累计\n造成伤害",
+   299
+  ],
+  [
+   "lea",
+   28902841,
+   "History\nDmg taken",
+   "累计\n承受伤害",
+   300
+  ],
+  [
+   "lea",
+   28902878,
+   "Surface\nspotting",
+   "对海\n探测",
+   301
+  ],
+  [
+   "lea",
+   28902915,
+   "Sub\nspotting",
+   "对潜\n探测",
+   302
+  ],
+  [
+   "lea",
+   28902952,
+   "Fuel\nconsumption",
+   "燃油\n消耗",
+   303
+  ],
+  [
+   "lea",
+   28902996,
+   "passed",
+   "通过",
+   304
+  ],
+  [
+   "lea",
+   28903003,
+   "yes",
+   "是",
+   69
+  ],
+  [
+   "lea",
+   28903133,
+   "%s (deleted)",
+   "%s（已删除）",
+   305
+  ],
+  [
+   "lea",
+   28903284,
+   "failed",
+   "未通过",
+   306
+  ],
+  [
+   "lea",
+   28903299,
+   "Aggressiveness: %s",
+   "进攻倾向：%s",
+   307
+  ],
+  [
+   "lea",
+   28903311,
+   "failed",
+   "未通过",
+   306
+  ],
+  [
+   "lea",
+   28903326,
+   "Time of day: %s",
+   "时段：%s",
+   308
+  ],
+  [
+   "lea",
+   28903338,
+   "failed",
+   "未通过",
+   306
+  ],
+  [
+   "lea",
+   28903354,
+   "Any coverage: %s",
+   "是否覆盖：%s",
+   309
+  ],
+  [
+   "lea",
+   28903366,
+   "failed",
+   "未通过",
+   306
+  ],
+  [
+   "lea",
+   28903381,
+   "Any effective planes: %s",
+   "是否有有效飞机：%s",
+   310
+  ],
+  [
+   "lea",
+   28903398,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   28903413,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   28903860,
+   "Base superiority stat: %s",
+   "基础制空值：%s",
+   312
+  ],
+  [
+   "lea",
+   28904063,
+   "Disruption after reduction: %s",
+   "减免后干扰：%s",
+   313
+  ],
+  [
+   "lea",
+   28904118,
+   "Disruption taken: %s",
+   "受到的干扰：%s",
+   314
+  ],
+  [
+   "lea",
+   28904180,
+   "Received reduction: %s",
+   "获得的减免：%s",
+   315
+  ],
+  [
+   "lea",
+   28904235,
+   "Contributed reduction: %s",
+   "提供的减免：%s",
+   316
+  ],
+  [
+   "lea",
+   28904386,
+   "Base attack stat: %s",
+   "基础攻击：%s",
+   317
+  ],
+  [
+   "lea",
+   28904441,
+   "Attack factor: %s",
+   "攻击系数：%s",
+   318
+  ],
+  [
+   "lea",
+   28904592,
+   "Base defense stat: %s",
+   "基础防御：%s",
+   319
+  ],
+  [
+   "lea",
+   28904647,
+   "Defense factor: %s",
+   "防御系数：%s",
+   320
+  ],
+  [
+   "lea",
+   28904798,
+   "Base agility stat: %s",
+   "基础机动：%s",
+   321
+  ],
+  [
+   "lea",
+   28904853,
+   "Agility factor: %s",
+   "机动系数：%s",
+   322
+  ],
+  [
+   "lea",
+   28905083,
+   "Divisions: %s",
+   "陆军师：%s",
+   323
+  ],
+  [
+   "lea",
+   28905143,
+   "Ships: %s",
+   "舰船：%s",
+   324
+  ],
+  [
+   "lea",
+   28905203,
+   "Railway guns: %s",
+   "列车炮：%s",
+   325
+  ],
+  [
+   "lea",
+   28905269,
+   "Logistics: %s",
+   "后勤：%s",
+   326
+  ],
+  [
+   "lea",
+   28905335,
+   "Buildings: %s",
+   "建筑：%s",
+   327
+  ],
+  [
+   "lea",
+   28905566,
+   "Planes: %s",
+   "飞机：%s",
+   328
+  ],
+  [
+   "lea",
+   28905632,
+   "AA: %s",
+   "防空：%s",
+   329
+  ],
+  [
+   "lea",
+   28905698,
+   "Intercepted en route: %s",
+   "途中遭拦截：%s",
+   330
+  ],
+  [
+   "lea",
+   28905764,
+   "Disrupted planes: %s",
+   "受干扰飞机：%s",
+   331
+  ],
+  [
+   "lea",
+   28905916,
+   "Base surface detection stat: %s",
+   "基础对海探测：%s",
+   332
+  ],
+  [
+   "lea",
+   28905977,
+   "Mission type multiplier: %s",
+   "任务类型倍率：%s",
+   333
+  ],
+  [
+   "lea",
+   28906038,
+   "Air superiority coverage: %s",
+   "制空覆盖率：%s",
+   334
+  ],
+  [
+   "lea",
+   28906099,
+   "Disruption factor: %s",
+   "干扰系数：%s",
+   335
+  ],
+  [
+   "lea",
+   28906160,
+   "Air spotter detection define: %s",
+   "空中侦察探测参数：%s",
+   336
+  ],
+  [
+   "lea",
+   28906228,
+   "Normalized wing size define: %s",
+   "标准联队规模参数：%s",
+   337
+  ],
+  [
+   "lea",
+   28906380,
+   "Base sub detection stat: %s",
+   "基础对潜探测：%s",
+   338
+  ],
+  [
+   "lea",
+   28906441,
+   "Mission type multiplier: %s",
+   "任务类型倍率：%s",
+   333
+  ],
+  [
+   "lea",
+   28906502,
+   "Air superiority coverage: %s",
+   "制空覆盖率：%s",
+   334
+  ],
+  [
+   "lea",
+   28906563,
+   "Disruption factor: %s",
+   "干扰系数：%s",
+   335
+  ],
+  [
+   "lea",
+   28906624,
+   "Air spotter detection define: %s",
+   "空中侦察探测参数：%s",
+   336
+  ],
+  [
+   "lea",
+   28906692,
+   "Normalized wing size define: %s",
+   "标准联队规模参数：%s",
+   337
+  ],
+  [
+   "lea",
+   28907714,
+   "%d air-wings in this region was included in most recent air region update.",
+   "最近一次空域更新计入了本空域的 %d 支联队。",
+   340
+  ],
+  [
+   "lea",
+   28907746,
+   "%d air-wings passing through this region was included in most recent air region update",
+   "最近一次空域更新计入了途经本空域的 %d 支联队。",
+   341
+  ],
+  [
+   "lea",
+   28907775,
+   "The most recent air region update included no air-wings.",
+   "最近一次空域更新未计入任何联队。",
+   342
+  ],
+  [
+   "lea",
+   28908100,
+   "(mission specific)",
+   "（特定任务）",
+   343
+  ],
+  [
+   "lea",
+   28908173,
+   "(generic)",
+   "（通用）",
+   344
+  ],
+  [
+   "lea",
+   28908267,
+   "Air-wing",
+   "联队",
+   289
+  ],
+  [
+   "lea",
+   28908304,
+   "Executing\nmission",
+   "执行中\n任务",
+   290
+  ],
+  [
+   "lea",
+   28908341,
+   "Carrier",
+   "舰载",
+   345
+  ],
+  [
+   "lea",
+   28908378,
+   "Planes",
+   "飞机",
+   293
+  ],
+  [
+   "lea",
+   28908415,
+   "Effect.\nplanes",
+   "有效\n飞机数",
+   294
+  ],
+  [
+   "lea",
+   28908463,
+   "yes",
+   "是",
+   69
+  ],
+  [
+   "lea",
+   28908584,
+   "%s (deleted)",
+   "%s（已删除）",
+   305
+  ],
+  [
+   "lea",
+   28908703,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   28908994,
+   "none (exercise)",
+   "无（演习）",
+   346
+  ],
+  [
+   "lea",
+   28909022,
+   "none (interc.)",
+   "无（拦截）",
+   347
+  ],
+  [
+   "lea",
+   28909033,
+   "none",
+   "无",
+   348
+  ],
+  [
+   "lea",
+   28909414,
+   "kamikaze",
+   "神风  ",
+   349
+  ],
+  [
+   "lea",
+   28909458,
+   "nuclear",
+   "核    ",
+   350
+  ],
+  [
+   "lea",
+   28909628,
+   "mine sweep",
+   "扫雷    ",
+   351
+  ],
+  [
+   "lea",
+   28910687,
+   "Air missions in region",
+   "区域空军任务",
+   352
+  ],
+  [
+   "lea",
+   28910735,
+   "Select a strategic region.",
+   "请选择一个战略区域。",
+   353
+  ],
+  [
+   "lea",
+   28910796,
+   "Region %d %s.",
+   "区域 %d %s。",
+   354
+  ],
+  [
+   "lea",
+   28910851,
+   "Last update ran %d hours ago.",
+   "距上次更新已过 %d 小时。",
+   355
+  ],
+  [
+   "lea",
+   28910885,
+   "night",
+   "夜间",
+   356
+  ],
+  [
+   "lea",
+   28910899,
+   "day",
+   "白天",
+   357
+  ],
+  [
+   "lea",
+   28910910,
+   "At the time it was %s in the region.",
+   "当时本区域为%s。",
+   358
+  ],
+  [
+   "lea",
+   28910971,
+   "Night coverage: %s",
+   "夜间覆盖率：%s",
+   359
+  ],
+  [
+   "lea",
+   28910990,
+   "No countries were present during last update.",
+   "上次更新时此处没有任何国家。",
+   360
+  ],
+  [
+   "lea",
+   28911039,
+   "No air update data has been captured yet.",
+   "尚未记录空域更新数据。",
+   361
+  ],
+  [
+   "lea",
+   28911131,
+   "combat (main enemy)",
+   "作战（主要敌人）",
+   735
+  ],
+  [
+   "lea",
+   28911139,
+   "defense",
+   "防御",
+   736
+  ],
+  [
+   "lea",
+   28911147,
+   "combat",
+   "作战",
+   737
+  ],
+  [
+   "lea",
+   28911155,
+   "defense (naval)",
+   "防御（海上）",
+   738
+  ],
+  [
+   "lea",
+   28911163,
+   "strategic",
+   "战略",
+   739
+  ],
+  [
+   "lea",
+   28911171,
+   "no targets",
+   "无目标",
+   740
+  ],
+  [
+   "lea",
+   28911179,
+   "unknown",
+   "未知",
+   741
+  ],
+  [
+   "lea",
+   28911298,
+   "AI Air Regions",
+   "AI 空域",
+   742
+  ],
+  [
+   "lea",
+   28911369,
+   "Invalid tag",
+   "国家代码无效",
+   22
+  ],
+  [
+   "lea",
+   28911467,
+   "Mission",
+   "任务",
+   743
+  ],
+  [
+   "lea",
+   28911737,
+   "Only top regions",
+   "仅显示重点区域",
+   744
+  ],
+  [
+   "lea",
+   28911749,
+   "Per mission share / Allowed / Rollover / Kept / New / Released / No base need a debug or release_d build.",
+   "各任务的份额、配额、结转、保留、新增、释放和无基地数据仅在 debug 或 release_d 版本中可用。",
+   745
+  ],
+  [
+   "lea",
+   28912524,
+   "Top regions: %d / %d (MAX_AIR_REGIONS_TO_CARE_ABOUT), summed top score: %d",
+   "重点区域：%d / %d（MAX_AIR_REGIONS_TO_CARE_ABOUT），总评分：%d",
+   746
+  ],
+  [
+   "lea",
+   28912630,
+   "No AI for this country",
+   "该国没有 AI",
+   747
+  ],
+  [
+   "lea",
+   28912838,
+   "Rank",
+   "排名",
+   748
+  ],
+  [
+   "lea",
+   28912850,
+   "Order the AI hands out planes in (highest score first)",
+   "AI 按评分从高到低分配飞机的顺序",
+   749
+  ],
+  [
+   "lea",
+   28912862,
+   "Region",
+   "区域",
+   750
+  ],
+  [
+   "lea",
+   28912874,
+   "Click to center the camera",
+   "单击将视角移至此处",
+   751
+  ],
+  [
+   "lea",
+   28912886,
+   "Type",
+   "类型",
+   752
+  ],
+  [
+   "lea",
+   28912898,
+   "Region type from who is present there",
+   "根据在场各方确定的区域类型",
+   753
+  ],
+  [
+   "lea",
+   28912909,
+   "Score",
+   "评分",
+   63
+  ],
+  [
+   "lea",
+   28912920,
+   "Final strategic importance, script part included",
+   "最终战略重要性，已计入脚本部分",
+   754
+  ],
+  [
+   "lea",
+   28912931,
+   "Script",
+   "脚本",
+   648
+  ],
+  [
+   "lea",
+   28912942,
+   "strategic_air_importance from ai_strategy (added after the distance factor)",
+   "ai_strategy 中的 strategic_air_importance（计算距离系数后再加上此值）",
+   755
+  ],
+  [
+   "lea",
+   28912953,
+   "Base dist",
+   "基地距离",
+   756
+  ],
+  [
+   "lea",
+   28912964,
+   "Distance from the nearest usable air base to the region edge. Requests a mission's wings cannot reach are dropped (Unmet 0), unless Script is positive",
+   "最近可用空军基地到区域边缘的距离。若联队航程不足且脚本值不为正，则忽略该需求，缺口记为 0。",
+   757
+  ],
+  [
+   "lea",
+   28912975,
+   "Top",
+   "重点",
+   758
+  ],
+  [
+   "lea",
+   28912986,
+   "Within MAX_AIR_REGIONS_TO_CARE_ABOUT and wants planes. Others get no planes",
+   "排名在 MAX_AIR_REGIONS_TO_CARE_ABOUT 范围内且需要飞机。其他区域不分配飞机。",
+   759
+  ],
+  [
+   "lea",
+   28912997,
+   "Share %",
+   "份额 %",
+   760
+  ],
+  [
+   "lea",
+   28913008,
+   "Score / summed score of all top regions. Debug data has the per mission share",
+   "本区评分除以全部重点区域总评分。调试数据包含各任务的份额。",
+   761
+  ],
+  [
+   "lea",
+   28913019,
+   "Asked",
+   "需求",
+   762
+  ],
+  [
+   "lea",
+   28913030,
+   "Planes requested for the selected mission",
+   "选中任务所需的飞机数",
+   763
+  ],
+  [
+   "lea",
+   28913041,
+   "Unmet",
+   "缺口",
+   764
+  ],
+  [
+   "lea",
+   28913052,
+   "Request left after keeping wings. Newly assigned wings are not subtracted",
+   "保留原有联队后的剩余需求，尚未扣除新分配的联队",
+   765
+  ],
+  [
+   "lea",
+   28913063,
+   "Present",
+   "在场",
+   766
+  ],
+  [
+   "lea",
+   28913074,
+   "Planes already on this mission in the region at last evaluation",
+   "上次评估时已在本区域执行该任务的飞机数",
+   767
+  ],
+  [
+   "lea",
+   28913085,
+   "Allowed",
+   "配额",
+   768
+  ],
+  [
+   "lea",
+   28913096,
+   "Budget for this mission: share of the pool + rollover, minus reserve. Kept and New both use it",
+   "任务配额等于飞机池份额加结转量再减去预备量。保留和新增的飞机均占用配额。",
+   769
+  ],
+  [
+   "lea",
+   28913107,
+   "Rollover",
+   "结转",
+   770
+  ],
+  [
+   "lea",
+   28913118,
+   "Unused allowance carried over from higher ranked regions",
+   "排名更高的区域转来的未用配额",
+   771
+  ],
+  [
+   "lea",
+   28913129,
+   "Kept",
+   "保留",
+   772
+  ],
+  [
+   "lea",
+   28913143,
+   "Planes kept from wings already on mission here. Uses up Allowed",
+   "从本区域已有任务联队中保留的飞机数，占用配额",
+   773
+  ],
+  [
+   "lea",
+   28913157,
+   "New",
+   "新增",
+   774
+  ],
+  [
+   "lea",
+   28913171,
+   "Planes of newly assigned wings",
+   "新分配联队的飞机数",
+   775
+  ],
+  [
+   "lea",
+   28913296,
+   "Released",
+   "释放",
+   776
+  ],
+  [
+   "lea",
+   28913310,
+   "Planes over budget freed up this update (MAX_AIR_WINGS_RELEASED_PER_UPDATE)",
+   "本次更新释放的超额飞机数（MAX_AIR_WINGS_RELEASED_PER_UPDATE）",
+   777
+  ],
+  [
+   "lea",
+   28913324,
+   "No base",
+   "无基地",
+   778
+  ],
+  [
+   "lea",
+   28913338,
+   "Wings that found no air base with room for this region",
+   "找不到有空位且能覆盖本区域的空军基地的联队数",
+   779
+  ],
+  [
+   "lea",
+   28913889,
+   "combat (main enemy)",
+   "作战（主要敌人）",
+   735
+  ],
+  [
+   "lea",
+   28913898,
+   "defense",
+   "防御",
+   736
+  ],
+  [
+   "lea",
+   28913907,
+   "combat",
+   "作战",
+   737
+  ],
+  [
+   "lea",
+   28913916,
+   "defense (naval)",
+   "防御（海上）",
+   738
+  ],
+  [
+   "lea",
+   28913925,
+   "strategic",
+   "战略",
+   739
+  ],
+  [
+   "lea",
+   28913934,
+   "no targets",
+   "无目标",
+   740
+  ],
+  [
+   "lea",
+   28913943,
+   "unknown",
+   "未知",
+   741
+  ],
+  [
+   "lea",
+   28914105,
+   "no base",
+   "无基地",
+   783
+  ],
+  [
+   "lea",
+   28914169,
+   "yes",
+   "是",
+   69
+  ],
+  [
+   "lea",
+   28914176,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   28914627,
+   "Select a strategic region on the map to see all its missions.",
+   "在地图上选择战略区域，查看该区域的所有任务。",
+   784
+  ],
+  [
+   "lea",
+   28914827,
+   "%s - %s, score %d (script %d), base distance %d",
+   "%s - %s，评分 %d（脚本 %d），基地距离 %d",
+   785
+  ],
+  [
+   "lea",
+   28914964,
+   "%s: asked %d, unmet %d, present %d",
+   "%s：需求 %d，缺口 %d，在场 %d",
+   786
+  ],
+  [
+   "lea",
+   28915076,
+   "%s: not evaluated by this AI.",
+   "%s：此 AI 尚未评估。",
+   787
+  ],
+  [
+   "lea",
+   28929876,
+   "Characters",
+   "角色列表",
+   368
+  ],
+  [
+   "lea",
+   28929939,
+   "Characters of %s",
+   "%s 的角色",
+   369
+  ],
+  [
+   "lea",
+   28930171,
+   "Advisor",
+   "顾问 ",
+   370
+  ],
+  [
+   "lea",
+   28930202,
+   "Advisor",
+   "顾问 ",
+   370
+  ],
+  [
+   "lea",
+   28930317,
+   "Country leader",
+   "国家领袖  ",
+   371
+  ],
+  [
+   "lea",
+   28930348,
+   "Country leader",
+   "国家领袖  ",
+   371
+  ],
+  [
+   "lea",
+   28930461,
+   "Unit leader",
+   "指挥官  ",
+   372
+  ],
+  [
+   "lea",
+   28930492,
+   "Unit leader",
+   "指挥官  ",
+   372
+  ],
+  [
+   "lea",
+   28930605,
+   "Scientist",
+   "科学家",
+   373
+  ],
+  [
+   "lea",
+   28930636,
+   "Scientist",
+   "科学家",
+   373
+  ],
+  [
+   "lea",
+   28930696,
+   "Non converted",
+   "未转换",
+   374
+  ],
+  [
+   "lea",
+   28930708,
+   "Converted",
+   "已转换",
+   375
+  ],
+  [
+   "lea",
+   28931376,
+   "Advisor",
+   "顾问 ",
+   370
+  ],
+  [
+   "lea",
+   28931393,
+   "Non converted",
+   "未转换",
+   374
+  ],
+  [
+   "lea",
+   28931615,
+   "Write Current Nation Characters",
+   "导出当前国家角色",
+   377
+  ],
+  [
+   "lea",
+   28931653,
+   "Write All Characters",
+   "导出全部角色",
+   378
+  ],
+  [
+   "lea",
+   28957161,
+   "Event Graph",
+   "事件关系图",
+   388
+  ],
+  [
+   "lea",
+   28957825,
+   "Toggle full graph",
+   "切换完整关系图",
+   391
+  ],
+  [
+   "lea",
+   28966750,
+   "Choose category",
+   "选择类别",
+   399
+  ],
+  [
+   "lea",
+   28966888,
+   "Choose scoring weights",
+   "选择评分权重",
+   400
+  ],
+  [
+   "lea",
+   28966933,
+   "Set negative weights for what you want to avoid (e.g. cost) and positive weights for what you want",
+   "不希望出现的属性（如成本）设为负权重，想要的设为正权重。              ",
+   401
+  ],
+  [
+   "lea",
+   28967005,
+   "Reset weights",
+   "重置权重",
+   402
+  ],
+  [
+   "lea",
+   28968547,
+   "max##",
+   "高##",
+   404
+  ],
+  [
+   "lea",
+   28968872,
+   "XP pl0x",
+   "获取经验",
+   405
+  ],
+  [
+   "lea",
+   28969535,
+   "Find new design",
+   "搜索新设计",
+   406
+  ],
+  [
+   "lea",
+   28969972,
+   "Found no available equipment. Have you researched the stuff yet?",
+   "未找到可用装备。请检查是否已研发。             ",
+   407
+  ],
+  [
+   "lea",
+   28970395,
+   "It took %ld ms to generate the design",
+   "生成设计用时 %ld 毫秒",
+   408
+  ],
+  [
+   "lea",
+   28970428,
+   "Error: %s",
+   "错误：%s",
+   409
+  ],
+  [
+   "lea",
+   28981648,
+   "Rule:",
+   "规则：",
+   450
+  ],
+  [
+   "lea",
+   28982158,
+   "Upgrade:",
+   "升级：",
+   451
+  ],
+  [
+   "lea",
+   28982275,
+   "Doctrine Sharing: ",
+   "学说共享：",
+   452
+  ],
+  [
+   "lea",
+   28982528,
+   "Faction Initiative Ai",
+   "AI 阵营倡议",
+   453
+  ],
+  [
+   "lea",
+   28982548,
+   "Sorted weighted list that the AI can choose from",
+   "可供 AI 选择的列表，按权重排序",
+   454
+  ],
+  [
+   "lea",
+   28983646,
+   "Faction Theaters",
+   "阵营战区",
+   455
+  ],
+  [
+   "lea",
+   28983972,
+   "Not in a faction :(",
+   "未加入阵营",
+   456
+  ],
+  [
+   "lea",
+   28984099,
+   "AI Templates",
+   "AI 模板",
+   457
+  ],
+  [
+   "lea",
+   28984598,
+   "%s - %d regions",
+   "%s - %d 个区域",
+   458
+  ],
+  [
+   "lea",
+   28984951,
+   "Assignment Priority - %d countries",
+   "分配优先级 - %d 个国家",
+   459
+  ],
+  [
+   "lea",
+   28985001,
+   "Cannot assign anyone :(",
+   "没有可分配的国家",
+   461
+  ],
+  [
+   "lea",
+   28985265,
+   "PREFERRED - ",
+   "优先 -    ",
+   462
+  ],
+  [
+   "lea",
+   28985296,
+   "PREFERRED - ",
+   "优先 -    ",
+   462
+  ],
+  [
+   "lea",
+   28985384,
+   "SUBJECT - ",
+   "属国 -  ",
+   463
+  ],
+  [
+   "lea",
+   28985415,
+   "SUBJECT - ",
+   "属国 -  ",
+   463
+  ],
+  [
+   "lea",
+   28985525,
+   "MAJOR - ",
+   "大国- ",
+   464
+  ],
+  [
+   "lea",
+   28985663,
+   "DIST: ",
+   "距离",
+   465
+  ],
+  [
+   "lea",
+   28985741,
+   "DIST: ",
+   "距离",
+   465
+  ],
+  [
+   "lea",
+   28985772,
+   "DIST: ",
+   "距离",
+   465
+  ],
+  [
+   "lea",
+   28985806,
+   "DIST: ",
+   "距离",
+   465
+  ],
+  [
+   "lea",
+   28986450,
+   "Regions - %d selectable",
+   "区域 - 可选 %d 个",
+   466
+  ],
+  [
+   "lea",
+   28987299,
+   "The AI doesn't want to create any theaters :(",
+   "AI 暂无创建战区的意愿",
+   469
+  ],
+  [
+   "lea",
+   28987706,
+   "Theaters - ",
+   "战区 -   ",
+   471
+  ],
+  [
+   "lea",
+   28987812,
+   "Theaters - ",
+   "战区 -   ",
+   471
+  ],
+  [
+   "lea",
+   28988085,
+   "The faction hasn't created any theaters :(",
+   "阵营尚未创建战区",
+   472
+  ],
+  [
+   "lea",
+   28988208,
+   "NO TEMPLATE",
+   "无模板",
+   473
+  ],
+  [
+   "lea",
+   28991238,
+   "Music",
+   "音乐",
+   474
+  ],
+  [
+   "lea",
+   28991291,
+   "Current playlist is empty",
+   "当前播放列表为空",
+   475
+  ],
+  [
+   "lea",
+   28991818,
+   "Music weights for current playlist (%s songs)",
+   "当前播放列表的音乐权重（%s 首）",
+   476
+  ],
+  [
+   "lea",
+   28991910,
+   "Sort by weight",
+   "按权重排序",
+   478
+  ],
+  [
+   "lea",
+   28993134,
+   "Game Info debug UI",
+   "游戏信息调试",
+   480
+  ],
+  [
+   "lea",
+   28993158,
+   "General game info",
+   "游戏概况",
+   481
+  ],
+  [
+   "lea",
+   28993244,
+   "Military Industrial Organisation Info",
+   "军工机构信息",
+   482
+  ],
+  [
+   "lea",
+   28993535,
+   "Organisations",
+   "军工机构",
+   483
+  ],
+  [
+   "lea",
+   28993619,
+   "Policies",
+   "政策",
+   484
+  ],
+  [
+   "lea",
+   28995822,
+   "Traits (pre-computed)",
+   "特质（预先计算）",
+   487
+  ],
+  [
+   "lea",
+   28996486,
+   " Base=",
+   "基值",
+   488
+  ],
+  [
+   "lea",
+   28996592,
+   " Base=",
+   "基值",
+   488
+  ],
+  [
+   "lea",
+   28996894,
+   " Path= NOT IMPLEMENTED",
+   "路径=尚未实现   ",
+   489
+  ],
+  [
+   "lea",
+   28996924,
+   " Path= NOT IMPLEMENTED",
+   "路径=尚未实现   ",
+   489
+  ],
+  [
+   "lea",
+   29001343,
+   ", For: ",
+   ",用于",
+   492
+  ],
+  [
+   "lea",
+   29001455,
+   ", For: ",
+   ",用于",
+   492
+  ],
+  [
+   "lea",
+   29001986,
+   ", Targets: ",
+   ",目标:   ",
+   493
+  ],
+  [
+   "lea",
+   29002749,
+   "No data",
+   "暂无数据",
+   494
+  ],
+  [
+   "lea",
+   29002914,
+   "(%s) %s [prio=%s]",
+   "(%s) %s [优先级=%s]",
+   495
+  ],
+  [
+   "lea",
+   29003980,
+   "AI strategy weight",
+   "AI 策略权重   ",
+   496
+  ],
+  [
+   "lea",
+   29004355,
+   "No data",
+   "暂无数据",
+   494
+  ],
+  [
+   "lea",
+   29004478,
+   "%s (%s needed)",
+   "%s（需要 %s）",
+   497
+  ],
+  [
+   "lea",
+   29004865,
+   "AI info",
+   "AI 信息",
+   498
+  ],
+  [
+   "lea",
+   29004999,
+   "Civs to use for purchases:  %s / %s / %s",
+   "可用于采购的民用工厂：%s / %s / %s",
+   499
+  ],
+  [
+   "lea",
+   29005314,
+   "Convoys to use for purchases:  %s / %s / %s",
+   "可用于采购的运输船：%s / %s / %s",
+   500
+  ],
+  [
+   "lea",
+   29005567,
+   "Available equipment (%s)",
+   "可用装备（%s）",
+   501
+  ],
+  [
+   "lea",
+   29005713,
+   "Equipment needs (%s archetypes)",
+   "装备需求（%s 种类型）",
+   503
+  ],
+  [
+   "lea",
+   29006272,
+   "International Market debug UI",
+   "国际市场调试",
+   505
+  ],
+  [
+   "lea",
+   29006337,
+   "International Market of %s (%s)",
+   "%s 的国际市场（%s）",
+   506
+  ],
+  [
+   "lea",
+   29006351,
+   "Country market",
+   "国家市场",
+   507
+  ],
+  [
+   "lea",
+   29006407,
+   "Add 500 CIC",
+   "增加 500 民用产能",
+   508
+  ],
+  [
+   "lea",
+   29006504,
+   "Current amount of CIC in bank: %s",
+   "当前民用产能余额：%s",
+   509
+  ],
+  [
+   "lea",
+   29006588,
+   "Market Stockpile",
+   "市场库存",
+   510
+  ],
+  [
+   "lea",
+   29006627,
+   "Equipment",
+   "装备",
+   511
+  ],
+  [
+   "lea",
+   29006863,
+   "Market Subsidies",
+   "市场补贴",
+   512
+  ],
+  [
+   "lea",
+   29006910,
+   "Subsidies",
+   "补贴",
+   513
+  ],
+  [
+   "lea",
+   29007169,
+   "Pending Requests",
+   "待处理请求",
+   514
+  ],
+  [
+   "lea",
+   29007463,
+   "Requests",
+   "请求",
+   515
+  ],
+  [
+   "lea",
+   29008042,
+   ", Civs: ",
+   ",民厂:",
+   516
+  ],
+  [
+   "lea",
+   29008091,
+   ", Civs: ",
+   ",民厂:",
+   516
+  ],
+  [
+   "lea",
+   29008115,
+   ", Civs: ",
+   ",民厂:",
+   516
+  ],
+  [
+   "lea",
+   29008152,
+   ", Civs: ",
+   ",民厂:",
+   516
+  ],
+  [
+   "lea",
+   29008570,
+   ", Equipment: ",
+   "，装备： ",
+   517
+  ],
+  [
+   "lea",
+   29008678,
+   ", Equipment: ",
+   "，装备： ",
+   517
+  ],
+  [
+   "lea",
+   29009274,
+   "\n, Subsidies:",
+   "\n，补贴：",
+   518
+  ],
+  [
+   "lea",
+   29009384,
+   "\n, Subsidies:",
+   "\n，补贴：",
+   518
+  ],
+  [
+   "lea",
+   29009978,
+   "Faction Member Status",
+   "阵营成员状态",
+   519
+  ],
+  [
+   "lea",
+   29010334,
+   "Faction: %s",
+   "阵营：%s",
+   520
+  ],
+  [
+   "lea",
+   29010356,
+   "Members:",
+   "成员：",
+   521
+  ],
+  [
+   "lea",
+   29011742,
+   "(Ratio:",
+   "(占比",
+   524
+  ],
+  [
+   "lea",
+   29011780,
+   "(Ratio:",
+   "(占比",
+   524
+  ],
+  [
+   "lea",
+   29012192,
+   "(Ratio:",
+   "(占比",
+   524
+  ],
+  [
+   "lea",
+   29013393,
+   "\tInfluence:",
+   "\t影响力：",
+   527
+  ],
+  [
+   "lea",
+   29013460,
+   "\t\tContribution Influence: %s",
+   "\t\t贡献产生的影响力：%s",
+   528
+  ],
+  [
+   "lea",
+   29013534,
+   "\t\tWarScore Influence: %s",
+   "\t\t战争分数产生的影响力：%s",
+   529
+  ],
+  [
+   "lea",
+   29013611,
+   "\t\tStored Influence: %s",
+   "\t\t已积累的影响力：%s",
+   530
+  ],
+  [
+   "lea",
+   29013688,
+   "\t\tIndustrial Capacity Influence: %s",
+   "\t\t工业产能产生的影响力：%s",
+   531
+  ],
+  [
+   "lea",
+   29013710,
+   "\tPower Projection:",
+   "\t力量投射：",
+   532
+  ],
+  [
+   "lea",
+   29013774,
+   "\t\tIndustrial PP: %s",
+   "\t\t工业力量投射：%s",
+   533
+  ],
+  [
+   "lea",
+   29013851,
+   "\t\tArmy PP: %s",
+   "\t\t陆军力量投射：%s",
+   534
+  ],
+  [
+   "lea",
+   29013928,
+   "\t\tNaval PP: %s",
+   "\t\t海军力量投射：%s",
+   535
+  ],
+  [
+   "lea",
+   29014005,
+   "\t\tAir PP: %s",
+   "\t\t空军力量投射：%s",
+   536
+  ],
+  [
+   "lea",
+   29014625,
+   "\tFaction's Total Influence: %s",
+   "\t阵营总影响力：%s",
+   537
+  ],
+  [
+   "lea",
+   29014729,
+   "\tFaction's Total PP %s",
+   "\t阵营总力量投射：%s",
+   538
+  ],
+  [
+   "lea",
+   29018268,
+   "Naval AI",
+   "海军 AI",
+   539
+  ],
+  [
+   "lea",
+   29018315,
+   "yes",
+   "是",
+   69
+  ],
+  [
+   "lea",
+   29018322,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   29018337,
+   "Small Navy: %s",
+   "小型海军：%s",
+   540
+  ],
+  [
+   "lea",
+   29018461,
+   "Fuel - Need: %f, Desire %f, Used %f, Available %f",
+   "燃油 - 需求 %f，期望 %f，已用 %f，可用 %f",
+   541
+  ],
+  [
+   "lea",
+   29018500,
+   "Goal-based AI",
+   "目标导向 AI",
+   543
+  ],
+  [
+   "lea",
+   29018578,
+   "Goals",
+   "目标",
+   544
+  ],
+  [
+   "lea",
+   29018798,
+   "Min priority: %f",
+   "最低优先级：%f",
+   546
+  ],
+  [
+   "lea",
+   29018830,
+   "Max priority: %f",
+   "最高优先级：%f",
+   547
+  ],
+  [
+   "lea",
+   29018872,
+   "Objectives",
+   "任务目标",
+   548
+  ],
+  [
+   "lea",
+   29019873,
+   " [UNDERSTAFFED ",
+   " [兵力不足 ",
+   549
+  ],
+  [
+   "lea",
+   29019988,
+   " [UNDERSTAFFED ",
+   " [兵力不足 ",
+   549
+  ],
+  [
+   "lea",
+   29021102,
+   " regions - Fleet: ",
+   "个海域-舰队: ",
+   552
+  ],
+  [
+   "lea",
+   29021605,
+   "Need (assigned / min / preferred):",
+   "需求（已分配 / 最少 / 期望）：",
+   553
+  ],
+  [
+   "lea",
+   29021735,
+   "Hold",
+   "待命",
+   554
+  ],
+  [
+   "lea",
+   29021744,
+   "Patrol",
+   "巡逻",
+   555
+  ],
+  [
+   "lea",
+   29021753,
+   "Strike Force",
+   "打击舰队",
+   556
+  ],
+  [
+   "lea",
+   29021762,
+   "Convoy Raiding",
+   "袭击运输船",
+   557
+  ],
+  [
+   "lea",
+   29021771,
+   "Convoy Escort",
+   "运输船护航",
+   558
+  ],
+  [
+   "lea",
+   29021780,
+   "Mines Planting",
+   "布雷",
+   559
+  ],
+  [
+   "lea",
+   29021789,
+   "Mines Sweeping",
+   "扫雷",
+   560
+  ],
+  [
+   "lea",
+   29021798,
+   "Training",
+   "训练",
+   153
+  ],
+  [
+   "lea",
+   29021807,
+   "Reserve Fleet",
+   "预备舰队",
+   561
+  ],
+  [
+   "lea",
+   29021816,
+   "Naval Invasion Support",
+   "登陆支援",
+   562
+  ],
+  [
+   "lea",
+   29021825,
+   "Unknown",
+   "未知",
+   96
+  ],
+  [
+   "lea",
+   29022143,
+   "Applicable templates: %s",
+   "适用模板：%s",
+   564
+  ],
+  [
+   "lea",
+   29022179,
+   "Assigned taskforces (%d):",
+   "已分配的特遣舰队（%d）：",
+   565
+  ],
+  [
+   "lea",
+   29022272,
+   "Hold",
+   "待命",
+   554
+  ],
+  [
+   "lea",
+   29022281,
+   "Patrol",
+   "巡逻",
+   555
+  ],
+  [
+   "lea",
+   29022290,
+   "Strike Force",
+   "打击舰队",
+   556
+  ],
+  [
+   "lea",
+   29022299,
+   "Convoy Raiding",
+   "袭击运输船",
+   557
+  ],
+  [
+   "lea",
+   29022308,
+   "Convoy Escort",
+   "运输船护航",
+   558
+  ],
+  [
+   "lea",
+   29022317,
+   "Mines Planting",
+   "布雷",
+   559
+  ],
+  [
+   "lea",
+   29022326,
+   "Mines Sweeping",
+   "扫雷",
+   560
+  ],
+  [
+   "lea",
+   29022335,
+   "Training",
+   "训练",
+   153
+  ],
+  [
+   "lea",
+   29022344,
+   "Reserve Fleet",
+   "预备舰队",
+   561
+  ],
+  [
+   "lea",
+   29022353,
+   "Naval Invasion Support",
+   "登陆支援",
+   562
+  ],
+  [
+   "lea",
+   29022362,
+   "Unknown",
+   "未知 ",
+   96
+  ],
+  [
+   "lea",
+   29022497,
+   "Regions:",
+   "海域：",
+   567
+  ],
+  [
+   "lea",
+   29022692,
+   "Go To##",
+   " 转 ##",
+   569
+  ],
+  [
+   "lea",
+   29022746,
+   "Go To##",
+   " 转 ##",
+   569
+  ],
+  [
+   "lea",
+   29022770,
+   "Go To##",
+   " 转 ##",
+   569
+  ],
+  [
+   "lea",
+   29022811,
+   "Go To##",
+   " 转 ##",
+   569
+  ],
+  [
+   "lea",
+   29023740,
+   "Taskforces",
+   "特遣舰队",
+   570
+  ],
+  [
+   "lea",
+   29024046,
+   "Tracked: %d  Missing: %d  Reserve ships: %d",
+   "已跟踪：%d  缺失：%d  预备舰船：%d",
+   571
+  ],
+  [
+   "lea",
+   29024164,
+   " [INCOMPLETE]",
+   " [未齐编] ",
+   572
+  ],
+  [
+   "lea",
+   29024240,
+   "Required:",
+   "必需：",
+   573
+  ],
+  [
+   "lea",
+   29024444,
+   "Optional:",
+   "可选：",
+   575
+  ],
+  [
+   "lea",
+   29025177,
+   " tracked, ",
+   "已跟踪,",
+   576
+  ],
+  [
+   "lea",
+   29025286,
+   " missing)",
+   " 缺失) ",
+   577
+  ],
+  [
+   "lea",
+   29025650,
+   "Name",
+   "名称",
+   578
+  ],
+  [
+   "lea",
+   29025667,
+   "Ships",
+   "舰船",
+   579
+  ],
+  [
+   "lea",
+   29025684,
+   "Str",
+   "强度",
+   580
+  ],
+  [
+   "lea",
+   29025701,
+   "AI Type",
+   "AI 类型",
+   581
+  ],
+  [
+   "lea",
+   29025718,
+   "Status",
+   "状态",
+   582
+  ],
+  [
+   "lea",
+   29025735,
+   "Objective",
+   "任务目标",
+   583
+  ],
+  [
+   "lea",
+   29026200,
+   "MISSING",
+   "缺失",
+   585
+  ],
+  [
+   "lea",
+   29026241,
+   "Reserve",
+   "预备",
+   586
+  ],
+  [
+   "lea",
+   29026283,
+   "Refitting",
+   "改装中",
+   587
+  ],
+  [
+   "lea",
+   29026319,
+   "Moving to Refit",
+   "前往改装",
+   588
+  ],
+  [
+   "lea",
+   29026356,
+   "Repairing",
+   "维修中",
+   589
+  ],
+  [
+   "lea",
+   29026397,
+   "In Combat",
+   "交战中",
+   590
+  ],
+  [
+   "lea",
+   29026438,
+   "Active",
+   "活动中",
+   591
+  ],
+  [
+   "lea",
+   29026464,
+   "Idle",
+   "空闲",
+   592
+  ],
+  [
+   "lea",
+   29026686,
+   "Contested",
+   "争夺中",
+   593
+  ],
+  [
+   "lea",
+   29026706,
+   "Friendly",
+   "友方",
+   594
+  ],
+  [
+   "lea",
+   29026727,
+   "Enemy",
+   "敌方",
+   595
+  ],
+  [
+   "lea",
+   29026945,
+   "Reserves",
+   "预备队",
+   597
+  ],
+  [
+   "lea",
+   29028492,
+   "Reserve ratio: %.0f%%",
+   "预备比例：%.0f%%",
+   598
+  ],
+  [
+   "lea",
+   29028529,
+   "Ship Type",
+   "舰种",
+   600
+  ],
+  [
+   "lea",
+   29028546,
+   "In Reserve",
+   "预备中",
+   601
+  ],
+  [
+   "lea",
+   29028563,
+   "Buffer",
+   "缓冲",
+   113
+  ],
+  [
+   "lea",
+   29028580,
+   "Available",
+   "可用",
+   602
+  ],
+  [
+   "lea",
+   29030071,
+   " (for ",
+   " (供 ",
+   604
+  ],
+  [
+   "lea",
+   29032075,
+   "PeaceConference",
+   "和平会议",
+   605
+  ],
+  [
+   "lea",
+   29032356,
+   "No ongoing peace conference...",
+   "当前没有正在进行的和平会议",
+   606
+  ],
+  [
+   "lea",
+   29032623,
+   "Peace conference - current player = ",
+   "和平会议 - 当前玩家 = ",
+   607
+  ],
+  [
+   "lea",
+   29032709,
+   "AI stuff",
+   "AI 决策",
+   608
+  ],
+  [
+   "lea",
+   29033283,
+   " (player)",
+   " (玩家)",
+   609
+  ],
+  [
+   "lea",
+   29033313,
+   " (player)",
+   " (玩家)",
+   609
+  ],
+  [
+   "lea",
+   29033382,
+   " points",
+   " 分   ",
+   610
+  ],
+  [
+   "lea",
+   29033946,
+   " desires",
+   " 意愿 ",
+   611
+  ],
+  [
+   "lea",
+   29034668,
+   " bid",
+   " 标",
+   613
+  ],
+  [
+   "lea",
+   29034725,
+   "%s (%i actions)",
+   "%s（%i 项行动）",
+   614
+  ],
+  [
+   "lea",
+   29034883,
+   " points",
+   " 分   ",
+   610
+  ],
+  [
+   "lea",
+   29035642,
+   "Winner status -",
+   "战胜方状态 -",
+   615
+  ],
+  [
+   "lea",
+   29035673,
+   "Human",
+   "人类玩家",
+   616
+  ],
+  [
+   "lea",
+   29036058,
+   "true",
+   "是",
+   618
+  ],
+  [
+   "lea",
+   29036065,
+   "false",
+   "否",
+   619
+  ],
+  [
+   "lea",
+   29036084,
+   "Player can play : %s",
+   "玩家能否行动：%s",
+   620
+  ],
+  [
+   "lea",
+   29037981,
+   "PID Controller Editor",
+   "PID 控制器编辑器",
+   621
+  ],
+  [
+   "lea",
+   29038273,
+   "Target",
+   "目标",
+   202
+  ],
+  [
+   "lea",
+   29038637,
+   "Plot",
+   "曲线图",
+   625
+  ],
+  [
+   "lea",
+   29038664,
+   "Converged after %i steps",
+   "经过 %i 步后收敛",
+   626
+  ],
+  [
+   "lea",
+   29038671,
+   "Failed to converge after %i steps",
+   "经过 %i 步仍未收敛",
+   627
+  ],
+  [
+   "lea",
+   29038721,
+   "Highest value: %s at index %i",
+   "峰值：%s，索引 %i",
+   628
+  ],
+  [
+   "lea",
+   29038798,
+   "First crossing target at %i",
+   "首次越过目标值的索引：%i",
+   629
+  ],
+  [
+   "lea",
+   29038812,
+   "Never crossing target",
+   "从未越过目标值",
+   630
+  ],
+  [
+   "lea",
+   29038856,
+   "Running: %c",
+   "运行状态：%c",
+   631
+  ],
+  [
+   "lea",
+   29038984,
+   "(null)",
+   "(空)",
+   632
+  ],
+  [
+   "lea",
+   29039029,
+   "%5llims %5ix %s_%s",
+   "%5lli毫秒 %5i次 %s_%s",
+   633
+  ],
+  [
+   "lea",
+   29039172,
+   "(null)",
+   "(空)",
+   632
+  ],
+  [
+   "lea",
+   29039182,
+   "%5llims %5ix %s_%s",
+   "%5lli毫秒 %5i次 %s_%s",
+   633
+  ],
+  [
+   "lea",
+   29039204,
+   "(null)",
+   "(空)",
+   632
+  ],
+  [
+   "lea",
+   29040947,
+   "Ticks compared: %d/%d",
+   "已比较的模拟步数：%d/%d",
+   634
+  ],
+  [
+   "lea",
+   29041837,
+   "Hourly tick average",
+   "每小时模拟耗时均值",
+   635
+  ],
+  [
+   "lea",
+   29041844,
+   "%s: %dus vs %dus (~equivalent)",
+   "%s：%d 微秒对比 %d 微秒（基本相同）",
+   636
+  ],
+  [
+   "lea",
+   29041874,
+   "%s: %dus vs %dus (%.2f%% slower)",
+   "%s：%d 微秒对比 %d 微秒（慢 %.2f%%）",
+   637
+  ],
+  [
+   "lea",
+   29041899,
+   "%s: %dus vs %dus (%.2f%% faster)",
+   "%s：%d 微秒对比 %d 微秒（快 %.2f%%）",
+   638
+  ],
+  [
+   "lea",
+   29041927,
+   "Hourly tick average",
+   "每小时模拟耗时均值",
+   635
+  ],
+  [
+   "lea",
+   29042190,
+   "%s: %dus vs %dus (%.2f%% slower)",
+   "%s：%d 微秒对比 %d 微秒（慢 %.2f%%）",
+   637
+  ],
+  [
+   "lea",
+   29042202,
+   "Hourly tick median",
+   "每小时模拟耗时中位数",
+   639
+  ],
+  [
+   "lea",
+   29042209,
+   "%s: %dus vs %dus (~equivalent)",
+   "%s：%d 微秒对比 %d 微秒（基本相同）",
+   636
+  ],
+  [
+   "lea",
+   29042239,
+   "%s: %dus vs %dus (%.2f%% faster)",
+   "%s：%d 微秒对比 %d 微秒（快 %.2f%%）",
+   638
+  ],
+  [
+   "lea",
+   29042270,
+   "Hourly tick median",
+   "每小时模拟耗时中位数",
+   639
+  ],
+  [
+   "lea",
+   29042442,
+   "%s: %dus vs %dus (%.2f%% slower)",
+   "%s：%d 微秒对比 %d 微秒（慢 %.2f%%）",
+   637
+  ],
+  [
+   "lea",
+   29042454,
+   "Hourly tick 90 percentile",
+   "每小时模拟耗时 P90",
+   640
+  ],
+  [
+   "lea",
+   29042461,
+   "%s: %dus vs %dus (~equivalent)",
+   "%s：%d 微秒对比 %d 微秒（基本相同）",
+   636
+  ],
+  [
+   "lea",
+   29042491,
+   "%s: %dus vs %dus (%.2f%% faster)",
+   "%s：%d 微秒对比 %d 微秒（快 %.2f%%）",
+   638
+  ],
+  [
+   "lea",
+   29042522,
+   "Hourly tick 90 percentile",
+   "每小时模拟耗时 P90",
+   640
+  ],
+  [
+   "lea",
+   29043459,
+   "Breakdown of selected tick",
+   "选中模拟步的耗时明细",
+   641
+  ],
+  [
+   "lea",
+   29043474,
+   "Breakdown of selected slice (averaged)",
+   "选中时间段的平均耗时明细",
+   642
+  ],
+  [
+   "lea",
+   29044135,
+   "Time (ms)",
+   "耗时（毫秒）",
+   643
+  ],
+  [
+   "lea",
+   29044144,
+   "Hourly Ticks Breakdown",
+   "每小时模拟耗时明细",
+   644
+  ],
+  [
+   "lea",
+   29044700,
+   "Profiler",
+   "性能分析器",
+   645
+  ],
+  [
+   "lea",
+   29044737,
+   "Timings",
+   "耗时统计",
+   647
+  ],
+  [
+   "lea",
+   29044776,
+   "Script",
+   "脚本",
+   648
+  ],
+  [
+   "lea",
+   29044857,
+   "Profiling in progress...",
+   "正在分析脚本性能…",
+   649
+  ],
+  [
+   "lea",
+   29044889,
+   "Stop",
+   "停止",
+   650
+  ],
+  [
+   "lea",
+   29045018,
+   "Profiling stopped",
+   "性能分析已停止",
+   651
+  ],
+  [
+   "lea",
+   29045050,
+   "Profiling data saved as %s",
+   "性能分析数据已保存至 %s",
+   652
+  ],
+  [
+   "lea",
+   29045082,
+   "Start",
+   "开始",
+   653
+  ],
+  [
+   "lea",
+   29045196,
+   "%5llims %5ix %s",
+   "%5lli毫秒 %5i次 %s",
+   654
+  ],
+  [
+   "lea",
+   29045210,
+   "(null)",
+   "(空)",
+   632
+  ],
+  [
+   "lea",
+   29045309,
+   "No child",
+   "无子项",
+   655
+  ],
+  [
+   "lea",
+   29045485,
+   "Timing data is being collected",
+   "正在采集耗时",
+   656
+  ],
+  [
+   "lea",
+   29045492,
+   "Timing data collection is disabled",
+   "未采集耗时",
+   657
+  ],
+  [
+   "lea",
+   29045523,
+   "Disable Collection",
+   "停止采集",
+   658
+  ],
+  [
+   "lea",
+   29045530,
+   "Enable Collection",
+   "开始采集",
+   659
+  ],
+  [
+   "lea",
+   29045587,
+   "Clear Data",
+   "清空数据",
+   660
+  ],
+  [
+   "lea",
+   29045675,
+   "Ticks",
+   "模拟步",
+   661
+  ],
+  [
+   "lea",
+   29045710,
+   "Save profile",
+   "保存分析结果",
+   662
+  ],
+  [
+   "lea",
+   29045717,
+   "Need more data",
+   "需要更多数据",
+   663
+  ],
+  [
+   "lea",
+   29045842,
+   "Save reference",
+   "保存为基准",
+   664
+  ],
+  [
+   "lea",
+   29045924,
+   "Frame smoothing is enabled, this will impact profiler accuracy",
+   "已启用帧平滑，会影响性能分析的准确性",
+   665
+  ],
+  [
+   "lea",
+   29045969,
+   "Disable",
+   "关闭",
+   666
+  ],
+  [
+   "lea",
+   29046033,
+   "Current",
+   "本次采样",
+   53
+  ],
+  [
+   "lea",
+   29046095,
+   "CPU: %s",
+   "处理器：%s",
+   667
+  ],
+  [
+   "lea",
+   29046110,
+   "HW Threads: %d",
+   "硬件线程数：%d",
+   668
+  ],
+  [
+   "lea",
+   29046122,
+   "On",
+   "开",
+   669
+  ],
+  [
+   "lea",
+   29046129,
+   "Off",
+   "关",
+   670
+  ],
+  [
+   "lea",
+   29046150,
+   "Multithreaded rendering: %s",
+   "多线程渲染：%s",
+   671
+  ],
+  [
+   "lea",
+   29046172,
+   "Reference",
+   "基准",
+   672
+  ],
+  [
+   "lea",
+   29046244,
+   "CPU: %s",
+   "处理器：%s",
+   667
+  ],
+  [
+   "lea",
+   29046259,
+   "HW Threads: %d",
+   "硬件线程数：%d",
+   668
+  ],
+  [
+   "lea",
+   29046282,
+   "Multithreaded rendering: %s",
+   "多线程渲染：%s",
+   671
+  ],
+  [
+   "lea",
+   29046321,
+   "Start Date: %s",
+   "开始日期：%s",
+   673
+  ],
+  [
+   "lea",
+   29046398,
+   "Duration: %d hourly ticks",
+   "持续时间：%d 个游戏小时",
+   674
+  ],
+  [
+   "lea",
+   29046420,
+   "Delta",
+   "差值",
+   675
+  ],
+  [
+   "lea",
+   29046589,
+   "Capture/Reference start date mismatch: %s vs %s",
+   "采样与基准的开始日期不一致：%s 与 %s",
+   676
+  ],
+  [
+   "lea",
+   29046852,
+   "Rendering",
+   "渲染",
+   677
+  ],
+  [
+   "lea",
+   29046973,
+   "Frame time",
+   "帧耗时",
+   678
+  ],
+  [
+   "lea",
+   29046980,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29047052,
+   "Frame time exclusing present",
+   "帧耗时（不含画面呈现）",
+   680
+  ],
+  [
+   "lea",
+   29047059,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29047082,
+   "Frames per second: %d",
+   "每秒帧数：%d",
+   681
+  ],
+  [
+   "lea",
+   29047131,
+   "Video memory: %dMB/%dMB",
+   "显存：%d MB/%d MB",
+   682
+  ],
+  [
+   "lea",
+   29047145,
+   "Video memory: -MB/-MB",
+   "显存：- MB/- MB",
+   683
+  ],
+  [
+   "lea",
+   29047171,
+   "No timing data yet, let the game run a few ticks...",
+   "暂无耗时数据，请让游戏运行几个模拟步…",
+   684
+  ],
+  [
+   "lea",
+   29047201,
+   "Last tick",
+   "上一模拟步",
+   685
+  ],
+  [
+   "lea",
+   29047276,
+   "Hourly",
+   "每小时",
+   686
+  ],
+  [
+   "lea",
+   29047322,
+   "Hourly",
+   "每小时",
+   686
+  ],
+  [
+   "lea",
+   29047329,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29047353,
+   "Daily",
+   "每日",
+   687
+  ],
+  [
+   "lea",
+   29047400,
+   "Daily",
+   "每日",
+   687
+  ],
+  [
+   "lea",
+   29047407,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29047431,
+   "Weekly",
+   "每周",
+   688
+  ],
+  [
+   "lea",
+   29047478,
+   "Weekly",
+   "每周",
+   688
+  ],
+  [
+   "lea",
+   29047485,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29047509,
+   "Monthly",
+   "每月",
+   689
+  ],
+  [
+   "lea",
+   29047556,
+   "Monthly",
+   "每月",
+   689
+  ],
+  [
+   "lea",
+   29047563,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29047600,
+   "Ticks per second: %d",
+   "每秒模拟步数：%d",
+   690
+  ],
+  [
+   "lea",
+   29047638,
+   "Last %d ticks average",
+   "最近 %d 步的均值",
+   691
+  ],
+  [
+   "lea",
+   29047714,
+   "Hourly",
+   "每小时",
+   686
+  ],
+  [
+   "lea",
+   29047805,
+   "Hourly",
+   "每小时",
+   686
+  ],
+  [
+   "lea",
+   29047812,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29047838,
+   "Daily",
+   "每日",
+   687
+  ],
+  [
+   "lea",
+   29047933,
+   "Daily",
+   "每日",
+   687
+  ],
+  [
+   "lea",
+   29047940,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29047966,
+   "Weekly",
+   "每周",
+   688
+  ],
+  [
+   "lea",
+   29048061,
+   "Weekly",
+   "每周",
+   688
+  ],
+  [
+   "lea",
+   29048068,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29048094,
+   "Monthly",
+   "每月",
+   689
+  ],
+  [
+   "lea",
+   29048189,
+   "Monthly",
+   "每月",
+   689
+  ],
+  [
+   "lea",
+   29048196,
+   "%s: %d ms",
+   "%s：%d 毫秒",
+   679
+  ],
+  [
+   "lea",
+   29048380,
+   "Tick Index",
+   "模拟步索引",
+   693
+  ],
+  [
+   "lea",
+   29048410,
+   "Tick Count",
+   "模拟步数",
+   694
+  ],
+  [
+   "lea",
+   29048854,
+   "Raid AI",
+   "突袭 AI",
+   695
+  ],
+  [
+   "lea",
+   29049130,
+   "Available raid types:",
+   "可用突袭类型：",
+   696
+  ],
+  [
+   "lea",
+   29049508,
+   " targets)",
+   " 目标) ",
+   697
+  ],
+  [
+   "lea",
+   29050056,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   29050065,
+   "yes",
+   "是",
+   69
+  ],
+  [
+   "lea",
+   29050076,
+   "    Has any potential raid units: %s",
+   "    有可用的突袭部队：%s",
+   698
+  ],
+  [
+   "lea",
+   29050088,
+   "no",
+   "否",
+   70
+  ],
+  [
+   "lea",
+   29050102,
+   "    Has any potential starting points: %s",
+   "    有可用的出发点：%s",
+   699
+  ],
+  [
+   "lea",
+   29050317,
+   "    (%s) %s - Score: %s",
+   "    (%s) %s - 评分：%s",
+   700
+  ],
+  [
+   "lea",
+   29051143,
+   "Raid Targets",
+   "突袭目标",
+   701
+  ],
+  [
+   "lea",
+   29051398,
+   "Existing targets: %d / %d",
+   "现有目标：%d / %d",
+   702
+  ],
+  [
+   "lea",
+   29051490,
+   "Detectable targets (",
+   "可探测目标 (   ",
+   703
+  ],
+  [
+   "lea",
+   29051752,
+   "DETECTED",
+   "已探测",
+   704
+  ],
+  [
+   "lea",
+   29051876,
+   "NOT DETECTED",
+   "未探测",
+   705
+  ],
+  [
+   "lea",
+   29052089,
+   " (Intel: ",
+   " (情报:",
+   706
+  ],
+  [
+   "lea",
+   29052123,
+   " (Intel: ",
+   " (情报:",
+   706
+  ],
+  [
+   "lea",
+   29053643,
+   "From air force intel over country: %s",
+   "来自该国空军情报：%s",
+   707
+  ],
+  [
+   "lea",
+   29053652,
+   "From navy intel over country: %s",
+   "来自该国海军情报：%s",
+   708
+  ],
+  [
+   "lea",
+   29053661,
+   "From army intel over country: %s",
+   "来自该国陆军情报：%s",
+   709
+  ],
+  [
+   "lea",
+   29053670,
+   "From civilian intel over country: %s",
+   "来自该国民事情报：%s",
+   710
+  ],
+  [
+   "lea",
+   29053728,
+   "From network strength: %s",
+   "来自情报网强度：%s",
+   711
+  ],
+  [
+   "lea",
+   29053783,
+   "From controlled neighbour states: %s",
+   "来自已控制的相邻地区：%s",
+   712
+  ],
+  [
+   "lea",
+   29053838,
+   "From air superiority: %s",
+   "来自制空权：%s",
+   713
+  ],
+  [
+   "lea",
+   29053893,
+   "From decryption: %s",
+   "来自破译：%s",
+   714
+  ],
+  [
+   "lea",
+   29053963,
+   "From enemy counter intel: %s",
+   "来自敌方反间谍能力：%s",
+   715
+  ],
+  [
+   "lea",
+   29053998,
+   "DETECTED",
+   "已探测",
+   704
+  ],
+  [
+   "lea",
+   29054280,
+   "Node #",
+   "节点",
+   716
+  ],
+  [
+   "lea",
+   29054381,
+   "Node #",
+   "节点",
+   716
+  ],
+  [
+   "lea",
+   29055215,
+   "Go To",
+   "定位",
+   724
+  ],
+  [
+   "lea",
+   29055571,
+   "Province: %d",
+   "省份：%d",
+   725
+  ],
+  [
+   "lea",
+   29055614,
+   "Total: %f",
+   "合计：%f",
+   726
+  ],
+  [
+   "lea",
+   29055655,
+   "Supplied: %f",
+   "已补给：%f",
+   727
+  ],
+  [
+   "lea",
+   29055921,
+   "Convoys: %d/%d",
+   "运输船：%d/%d",
+   728
+  ],
+  [
+   "lea",
+   29056459,
+   "Pan",
+   "平移",
+   729
+  ],
+  [
+   "lea",
+   29056982,
+   "  %s: asked %f received %f (%d)",
+   "  %s：请求 %f，收到 %f（%d）",
+   730
+  ],
+  [
+   "lea",
+   29057355,
+   "Supply",
+   "补给",
+   731
+  ],
+  [
+   "lea",
+   29057963,
+   "Trucks: %d/%d",
+   "卡车：%d/%d",
+   732
+  ],
+  [
+   "lea",
+   29058004,
+   "Trucks Buffer: %d/%d",
+   "卡车储备：%d/%d",
+   733
+  ],
+  [
+   "lea",
+   29058265,
+   "Convoys: %d/%d",
+   "运输船：%d/%d",
+   728
+  ],
+  [
+   "va",
+   44839392,
+   "Countries Parallel",
+   "国家并行",
+   -1
+  ],
+  [
+   "va",
+   44839400,
+   "Countries Serial",
+   "国家串行",
+   -1
+  ],
+  [
+   "va",
+   44839408,
+   "States Parallel",
+   "地区并行",
+   -1
+  ],
+  [
+   "va",
+   44839416,
+   "States Serial",
+   "地区串行",
+   -1
+  ],
+  [
+   "va",
+   44839424,
+   "Supply",
+   "补给",
+   -1
+  ],
+  [
+   "va",
+   44839432,
+   "Ai Actors",
+   "AI行为",
+   -1
+  ],
+  [
+   "va",
+   44839440,
+   "Combat",
+   "战斗",
+   -1
+  ],
+  [
+   "va",
+   44839448,
+   "Weather",
+   "天气",
+   -1
+  ],
+  [
+   "va",
+   44839456,
+   "Strategic Air",
+   "战略空军",
+   -1
+  ],
+  [
+   "va",
+   44839464,
+   "Strategic Navy",
+   "战略海军",
+   -1
+  ],
+  [
+   "va",
+   44839472,
+   "Units",
+   "部队",
+   -1
+  ],
+  [
+   "va",
+   44839480,
+   "International Market",
+   "国际市场",
+   -1
+  ],
+  [
+   "va",
+   44839488,
+   "Raids",
+   "突袭",
+   -1
+  ],
+  [
+   "va",
+   44839496,
+   "Doctrines",
+   "学说",
+   -1
+  ],
+  [
+   "va",
+   44839504,
+   "Misc",
+   "其他",
+   -1
+  ],
+  [
+   "bytes",
+   44183184,
+   "DEBUG UI - Evolutionary Plane Designer",
+   "飞机与舰船演化设计器\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+   -2
+  ],
+  [
+   "bytes",
+   44183224,
+   "Choose airframe",
+   "选择载具\u0000\u0000\u0000",
+   -2
+  ],
+  [
+   "bytes",
+   44183544,
+   "DEBUG UI - Evolutionary Tank Designer",
+   "坦克演化设计器\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+   -2
+  ],
+  [
+   "bytes",
+   44183584,
+   "Choose weight class",
+   "选择重量级别\u0000",
+   -2
+  ],
+  [
+   "bytes",
+   44823464,
+   "[decision] ",
+   "[决议]   ",
+   -2
+  ],
+  [
+   "bytes",
+   44823848,
+   "Best (all): ",
+   "全局最优",
+   -2
+  ],
+  [
+   "bytes",
+   44823880,
+   "Best (role): ",
+   "用途最优:",
+   -2
+  ],
+  [
+   "bytes",
+   44824600,
+   "Includes divisions with unfulfilled equipment requests",
+   "包含装备需求尚未满足的师。               ",
+   -2
+  ],
+  [
+   "bytes",
+   44824904,
+   "GoTo ",
+   "至  ",
+   -2
+  ],
+  [
+   "bytes",
+   44825728,
+   "SectionID: ",
+   "区段ID:  ",
+   -2
+  ],
+  [
+   "bytes",
+   44825744,
+   "Enemy Provinces: ",
+   "敌方省份：  ",
+   -2
+  ],
+  [
+   "bytes",
+   44827104,
+   "Should not be needed but would fix issues with equipment being associated with the wrong archetype",
+   "通常无需此操作。若装备关联到了错误的装备类型，可用它修复。           ",
+   -2
+  ],
+  [
+   "bytes",
+   44828524,
+   "Unit: ",
+   "部队",
+   -2
+  ],
+  [
+   "bytes",
+   44828536,
+   "State: ",
+   "地区:",
+   -2
+  ],
+  [
+   "bytes",
+   44829136,
+   "superiority",
+   "制空     ",
+   -2
+  ],
+  [
+   "bytes",
+   44829168,
+   "strat. bomb",
+   "轰炸     ",
+   -2
+  ],
+  [
+   "bytes",
+   44829184,
+   "barrage",
+   "弹幕 ",
+   -2
+  ],
+  [
+   "bytes",
+   44829192,
+   "naval strike",
+   "对舰攻击",
+   -2
+  ],
+  [
+   "bytes",
+   44829224,
+   "port strike",
+   "袭港     ",
+   -2
+  ],
+  [
+   "bytes",
+   44829240,
+   "logi. strike",
+   "后勤打击",
+   -2
+  ],
+  [
+   "bytes",
+   44829256,
+   "air supply",
+   "空投    ",
+   -2
+  ],
+  [
+   "bytes",
+   44829272,
+   "mine plant",
+   "布雷    ",
+   -2
+  ],
+  [
+   "bytes",
+   44829312,
+   "nav. patrol",
+   "海巡     ",
+   -2
+  ],
+  [
+   "bytes",
+   44829344,
+   "unrecognized",
+   "无法识别",
+   -2
+  ],
+  [
+   "bytes",
+   44834512,
+   "min bound##",
+   "下限值##",
+   -2
+  ],
+  [
+   "bytes",
+   44834528,
+   "max bound##",
+   "上限值##",
+   -2
+  ],
+  [
+   "bytes",
+   44834540,
+   "min##",
+   "低##",
+   -2
+  ],
+  [
+   "bytes",
+   44834568,
+   "Too lazy to earn your own XP? Click here and become rich!",
+   "懒得攒经验？点击这里获取大量经验！      ",
+   -2
+  ],
+  [
+   "bytes",
+   44834728,
+   "Click this button to generate a design",
+   "点击此按钮生成新设计。     ",
+   -2
+  ],
+  [
+   "bytes",
+   44835400,
+   "Setup a faction facility",
+   "设立阵营设施      ",
+   -2
+  ],
+  [
+   "bytes",
+   44835440,
+   "Create a faction theater",
+   "创建阵营战区      ",
+   -2
+  ],
+  [
+   "bytes",
+   44835488,
+   "New Facility",
+   "新建设施",
+   -2
+  ],
+  [
+   "bytes",
+   44835696,
+   "AI Weights - ",
+   "AI 权重 -  ",
+   -2
+  ],
+  [
+   "bytes",
+   44836328,
+   "Base value (precomputed): ",
+   "预计算基础值：     ",
+   -2
+  ],
+  [
+   "bytes",
+   44836392,
+   ", Condition: ",
+   "，条件： ",
+   -2
+  ],
+  [
+   "bytes",
+   44836512,
+   "Amount wanted of archetype",
+   "该类装备需求量     ",
+   -2
+  ],
+  [
+   "bytes",
+   44836544,
+   "Available on market",
+   "市场供应量    ",
+   -2
+  ],
+  [
+   "bytes",
+   44836568,
+   "Total prio score",
+   "优先总分    ",
+   -2
+  ],
+  [
+   "bytes",
+   44836592,
+   "Equipment variant score",
+   "装备型号评分     ",
+   -2
+  ],
+  [
+   "bytes",
+   44836616,
+   "CIC value needed",
+   "所需CIC       ",
+   -2
+  ],
+  [
+   "bytes",
+   44836640,
+   "Subsidy value",
+   "补贴金额 ",
+   -2
+  ],
+  [
+   "bytes",
+   44836656,
+   "Cost/unit",
+   "单价   ",
+   -2
+  ],
+  [
+   "bytes",
+   44836696,
+   "Diplo opinion",
+   "外交关系 ",
+   -2
+  ],
+  [
+   "bytes",
+   44836728,
+   "Estimated production cost to fix",
+   "预计修复生产成本        ",
+   -2
+  ],
+  [
+   "bytes",
+   44837036,
+   ", To: ",
+   ", 至:",
+   -2
+  ],
+  [
+   "bytes",
+   44838856,
+   "Still playing   : ",
+   "仍在操作：   ",
+   -2
+  ],
+  [
+   "bytes",
+   44838880,
+   "Ended turn      : ",
+   "已结束回合：",
+   -2
+  ],
+  [
+   "bytes",
+   44838904,
+   "Done            : ",
+   "已完成：      ",
+   -2
+  ],
+  [
+   "bytes",
+   44842216,
+   "deleted",
+   "删除 ",
+   -2
+  ],
+  [
+   "bytes",
+   28841977,
+   ", Front ",
+   ",战线 ",
+   -2
+  ],
+  [
+   "bytes",
+   28859930,
+   "GoTo",
+   "至 ",
+   -2
+  ],
+  [
+   "bytes",
+   28877404,
+   " of ",
+   "的 ",
+   -2
+  ],
+  [
+   "bytes",
+   28892779,
+   " Demand:",
+   " 需求:",
+   -2
+  ],
+  [
+   "bytes",
+   28896448,
+   " Score: ",
+   " 评分:",
+   -2
+  ],
+  [
+   "bytes",
+   28909365,
+   "paradrop",
+   "空降  ",
+   -2
+  ],
+  [
+   "bytes",
+   28983122,
+   "Weight: ",
+   "权重: ",
+   -2
+  ],
+  [
+   "bytes",
+   28985497,
+   "MAJOR - ",
+   "大国- ",
+   -2
+  ],
+  [
+   "bytes",
+   29003063,
+   "From",
+   "从 ",
+   -2
+  ],
+  [
+   "bytes",
+   29033918,
+   " desires",
+   " 意愿 ",
+   -2
+  ],
+  [
+   "bytes",
+   29034648,
+   " bid",
+   " 标",
+   -2
+  ],
+  [
+   "parts",
+   [
+    [
+     28847873,
+     0
+    ],
+    [
+     28847884,
+     4
+    ],
+    [
+     28847896,
+     6
+    ]
+   ],
+   "unknown",
+   "未知 ",
+   -3
+  ],
+  [
+   "parts",
+   [
+    [
+     28855437,
+     0
+    ],
+    [
+     28855448,
+     4
+    ]
+   ],
+   "Supply",
+   "补给",
+   -3
+  ],
+  [
+   "parts",
+   [
+    [
+     29007612,
+     0
+    ],
+    [
+     29007623,
+     4
+    ]
+   ],
+   "From: ",
+   "来自",
+   -3
+  ],
+  [
+   "parts",
+   [
+    [
+     28909155,
+     0
+    ],
+    [
+     28909165,
+     8
+    ]
+   ],
+   "interception",
+   "拦截      ",
+   -3
+  ],
+  [
+   "parts",
+   [
+    [
+     28909862,
+     0
+    ],
+    [
+     28909871,
+     4
+    ]
+   ],
+   "recon",
+   "侦  ",
+   -3
+  ],
+  [
+   "lea",
+   32883547,
+   "Enable AI View",
+   "启用 AI 视图",
+   -4
+  ],
+  [
+   "lea",
+   32883771,
+   "Enable human_ai",
+   "启用玩家 AI（human_ai）",
+   -4
+  ],
+  [
+   "lea",
+   32884092,
+   "Tag",
+   "国家代码",
+   -4
+  ],
+  [
+   "lea",
+   32909848,
+   "No techs",
+   "没有科技",
+   -4
+  ],
+  [
+   "lea",
+   32909878,
+   "Ignore",
+   "忽略",
+   -4
+  ],
+  [
+   "lea",
+   32909913,
+   "Completed",
+   "已完成",
+   -4
+  ],
+  [
+   "lea",
+   32909940,
+   "Unavailable",
+   "不可用",
+   -4
+  ],
+  [
+   "lea",
+   32909967,
+   "Doctrines",
+   "学说",
+   -4
+  ],
+  [
+   "lea",
+   32909979,
+   "Sort by",
+   "排序依据",
+   -4
+  ],
+  [
+   "lea",
+   32910009,
+   "Name",
+   "名称",
+   -4
+  ],
+  [
+   "lea",
+   32910091,
+   "Script weight",
+   "脚本权重",
+   -4
+  ],
+  [
+   "lea",
+   32910132,
+   "Final weight",
+   "最终权重",
+   -4
+  ],
+  [
+   "lea",
+   32910470,
+   "Nr of techs: %s",
+   "科技数量：%s",
+   -4
+  ],
+  [
+   "lea",
+   32910557,
+   "token",
+   "标识",
+   -4
+  ],
+  [
+   "lea",
+   32910581,
+   "script weight",
+   "脚本权重",
+   -4
+  ],
+  [
+   "lea",
+   32910605,
+   "final weight",
+   "最终权重",
+   -4
+  ],
+  [
+   "bytes",
+   45167112,
+   "Needed to disable rendering during AI update",
+   "用于在 AI 更新期间暂停渲染。    ",
+   -4
+  ],
+  [
+   "bytes",
+   45167176,
+   "Most AI values are only computed when AI is turned on",
+   "大部分 AI 数值仅在 AI 启用时计算。      ",
+   -4
+  ]
+ ]
+}
