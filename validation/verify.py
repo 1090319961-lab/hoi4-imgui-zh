@@ -9,9 +9,11 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parent
 PKG = ROOT.parent
-BUILD = [('sample','target_x64.exe','89a2490b21bba02f95c753b30399f563ade2cfa8af4ac7068cd77a4c0637a2fd'),
+BUILD = [('postern','postern.exe','d4584fdaf6593ca08696715c8fb773a87bde28727c92b6b7f796c9b01aab16fe'),
+         ('sample','target_x64.exe','89a2490b21bba02f95c753b30399f563ade2cfa8af4ac7068cd77a4c0637a2fd'),
          ('steam','steam.exe','7c0be4eabf7dff4b9f0196850587325668f383180ae27a6d50623ce307683ecf')]
 FONT_SHA256 = '9b1959db3b3abeb7efdaec26edf7dfe871a6039de8d614af7248575207be629e'
+FONT_NAMES = {FONT_SHA256:b'SimHei', 'f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a':b'LXGWWenKai-Medium'}
 MD=capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_64)
 MD.detail=True
 FMT=re.compile(r'%(?:%|(?:[0-9]+\$)?[+ 0#\-\']*(?:\*|[0-9]+)?(?:\.(?:\*|[0-9]+)?)?(?:ll|hh|I64|I32|l|h|z|t|j|L)?[diuoxXfFeEgGaAcspn])')
@@ -46,7 +48,7 @@ def decode_font(encoded, expected):
         ttf.extend(raw[off+3:off+4+n]);off+=4+n
     need(len(ttf)==size and zlib.adler32(ttf)==struct.unpack_from('>I',raw,off+2)[0],'stb checksum/length')
     need(0<=len(raw)-off-6<4 and not any(raw[off+6:]),'stb alignment')
-    need(sha(ttf)==FONT_SHA256,'font file hash mismatch')
+    need(sha(ttf) in FONT_NAMES,'font file hash mismatch')
     return ttf
 
 def audit(kind, source, expected, localized):
@@ -128,7 +130,8 @@ def audit(kind, source, expected, localized):
     # Match the original default-font sequence and dereference the actual operands.
     f=meta['font']
     a,b=mem_ref(f,'lea')
-    zstr(original,a,b'ProggyClean.ttf, %dpx','font name');chunk(b,b'SimHei.ttf, %dpx\0','name')
+    zstr(original,a,b'ProggyClean.ttf, %dpx','font name')
+    name_pos=b
     a,b=mem_ref(f-43,'movss')
     px=struct.unpack_from('<f',trial,b)[0]
     need(struct.unpack_from('<f',original,a)==(13.0,) and px in (13,16,18),'font pixel size')
@@ -155,6 +158,7 @@ def audit(kind, source, expected, localized):
     encoded=trial[b-2:trial.index(0,b-2)]
     chunk(b-2,encoded+b'\0','font')
     ttf=decode_font(encoded,size)
+    chunk(name_pos,FONT_NAMES[sha(ttf)]+b'.ttf, %dpx\0','name')
     cmap=TTFont(io.BytesIO(ttf)).getBestCmap()
     print(f'Font {px:g}px; STB / Base85 round trip {len(ttf)} bytes SHA256={sha(ttf)}; {len(glyphs & cmap.keys())} mapped codepoints.')
     # Compare all pointers, string bytes, format sequences, inline MOV operands, and the translation pool.
